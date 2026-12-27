@@ -2,7 +2,7 @@
 
 > 📝 **Read this first.** A full-length practice exam in the style of Anthropic's [Claude Certified Developer: Foundations exam guide, version 1.1](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf): 70 scenario questions in 120 minutes, spread across the guide's eight domains in its weights. About half of the questions are on eight cases, three to five on each, and the others stand alone. A case holds for the questions under it, down to the next heading, and it often decides between two options that are both good practice: look for the fact or the constraint that settles it. Claude wrote it for this bootcamp and checked each key against the book, but an exam expert has not yet reviewed it, so if you think a key is wrong, check the book section it names and [create an issue](https://github.com/panaversity/learn-self-improving-workers/issues). It is not the real exam or a copy of it.
 
-**How to sit it.** One sitting, a 120-minute clock and no notes, on paper with every AI app closed, on [its own page](https://panaversity.github.io/learn-self-improving-workers/practice/mock-b.html), which keeps the time and shows no answer before the end, or in the [practice-questions skill](../../docs/practice-questions.md)'s timed mode, which shows one question at a time and gives no verdict and no help until you finish (step 28, instruction 6). Each question says how many answers to choose. On paper, write your answers on paper or in a plain text file, numbered 1 to 70. At question 35, about 60 minutes should have passed. Flag any question you are unsure of and come back to it at the end. Only when the clock stops, open [answers.md](answers.md) and score yourself by domain. Never paste these questions into an AI chat, now or later: record only question numbers, domains and book sections.
+**How to sit it.** One sitting, a 120-minute clock and no notes, with every AI app closed, on [its own page](https://panaversity.github.io/learn-self-improving-workers/practice/mock-b.html), which keeps the time and shows no answer before the end, or on paper; or in the [practice-questions skill](../../docs/practice-questions.md)'s timed mode, which shows one question at a time and gives no verdict and no help until you finish (step 28, instruction 6). Each question says how many answers to choose. On paper, write your answers on paper or in a plain text file, numbered 1 to 70. At question 35, about 60 minutes should have passed. Flag any question you are unsure of and come back to it at the end. Only when the clock stops, open [answers.md](answers.md) and score yourself by domain. Never paste these questions into an AI chat, now or later: record only question numbers, domains and book sections.
 
 Sit this only after Mock A, at least three days later, so it stays unseen until then.
 
@@ -254,7 +254,7 @@ Which two changes should the team make? *Choose two.*
 
 > Chams Toit puts solar panels on roofs in the south of Tunisia. During the day, its salespeople photograph roofs and type in the measurements. From seven in the evening, a program works through about 400 roofs, one after the other. For each roof, a worker on Claude writes a quote.
 >
-> To write a quote, the model calls two tools in the same turn. `get_prices` reads the company's own price list. `get_sun_hours` asks a weather service, which is often down for a whole night. In tests, the model guessed the sun hours after an error, and the code's checks can't see a guess.
+> To write a quote, the model calls two tools in the same turn. `get_prices` reads the company's own price list, which changes once a year. `get_sun_hours` asks a weather service, which is often down for a whole night. In tests, the model guessed the sun hours after an error, and the code's checks can't see a guess.
 >
 > Code checks each quote. The office opens at seven in the morning, and by eight its staff can write at most 12 failed quotes again by hand.
 >
@@ -369,7 +369,7 @@ The team wants to pay as little as it can. Which level should the program use? *
 - **C.** A job that sends the readings to the server each hour
 - **D.** A connector that the AI app starts on that laptop
 
-**38.** Belkis doesn't want to explain the same steps again every week. What should the team build for the divers' hours? *Choose one.*
+**38.** Belkis doesn't want to explain the same steps again every week. The team will build one thing for everybody who needs the divers' hours. What should it be? *Choose one.*
 
 - **A.** A subagent that adds up the hours each week
 - **B.** A new tool on the company's own remote MCP server
@@ -613,7 +613,7 @@ What should the team change in the code? *Choose one.*
 >
 > 1. Customs takes the papers of a load until two days after its arrival.
 > 2. From 1 December to 31 January, the busy season, no change to the worker's code or model goes live.
-> 3. A country can change its import rules on any day. Two export officers approve the new rule on a web page, and it must count within the hour. They don't work with Git.
+> 3. A country can change its import rules on any day. Two export officers approve the new rule on a web page, and it must count within the hour, for all papers that are ordered after that. They don't work with Git.
 
 **63.** Which two changes will lower the cost of the afternoon's requests, with all the papers still complete and on time? *Choose two.*
 

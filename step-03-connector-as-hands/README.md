@@ -148,30 +148,30 @@ Read the table of tool calls I added to ARCHITECTURE.md. Don't rewrite it. Check
 
 **1.** How should the model get an answer from the fit table? *Choose one.*
 
-- **A.** Through a new tool on the MCP server that the staff already use
-- **B.** Through the system prompt, with the whole table as fixed text
-- **C.** Through a second MCP server that holds only this one table
-- **D.** Through a function in the worker's own program that searches the file
+- **A.** Through the system prompt, with the whole table as fixed text
+- **B.** Through a second MCP server that holds only this one table
+- **C.** Through a function in the worker's own program that searches the file
+- **D.** Through a new tool on the MCP server that the staff already use
 
 **2.** How should the worker reach the stock tools on the MCP server? *Choose one.*
 
-- **A.** The IT team gives the server a public address with sign-in, for the MCP connector
-- **B.** The worker's own program calls the server, and returns the results to the model
-- **C.** The request names the server's address, and the Claude API's MCP connector calls it
+- **A.** The request names the server's address, and the Claude API's MCP connector calls it
+- **B.** The IT team gives the server a public address with sign-in, for the MCP connector
+- **C.** The worker's own program calls the server, and returns the results to the model
 - **D.** A nightly job copies the stock to a public server, and the MCP connector calls that
 
 **3.** `get_part_stock` gets one part number. What should it return to this worker? *Choose one.*
 
 - **A.** All the shelves, but only with their number and the pieces on them
 - **B.** The number of pieces in all depots, and the lowest number allowed
-- **C.** The shelves in pages of 50, with a cursor for the next page
-- **D.** The 20 shelves that hold the most pieces, and how many shelves there are
+- **C.** The 20 shelves that hold the most pieces, and how many shelves there are
+- **D.** The shelves in pages of 50, with a cursor for the next page
 
 **4.** An order names a part by its old number. What should `get_part_stock` return? *Choose one.*
 
 - **A.** The stock of the new number, with both numbers in the result
-- **B.** An error that says no part has this number, and which tool searches by name
-- **C.** A stock of zero for the old number, with a note that it is no longer in use
+- **B.** A stock of zero for the old number, with a note that it is no longer in use
+- **C.** An error that says no part has this number, and which tool searches by name
 - **D.** An error that gives the new number, and says that a person must confirm it
 
 #### Case 2: Crowns before noon
@@ -190,24 +190,24 @@ Read the table of tool calls I added to ARCHITECTURE.md. Don't rewrite it. Check
 
 **5.** Which fields should the tool give to the worker for a new work card? *Choose one.*
 
-- **A.** The patient's name, date of birth, tooth, colour and order number
+- **A.** The order number, the tooth and the colour
 - **B.** The patient's initials, the tooth, the colour and the order number
-- **C.** The order number, the tooth and the colour
-- **D.** The patient's name, the tooth, the colour and the order number
+- **C.** The patient's name, the tooth, the colour and the order number
+- **D.** The patient's name, date of birth, tooth, colour and order number
 
 **6.** With which sign-in should the morning run call the MCP server? *Choose one.*
 
-- **A.** One service token for each dentist, and a separate run for each token
+- **A.** One service token for the lab, which can read orders and nothing else
 - **B.** One service token for the lab, which can read orders and set their state
-- **C.** One service token for the lab, which can read orders and change all their fields
-- **D.** One service token for the lab, which can read orders and nothing else
+- **C.** One service token for each dentist, and a separate run for each token
+- **D.** One service token for the lab, which can read orders and change all their fields
 
 **7.** The tool `list_orders` is called once each morning. Which orders should it return? *Choose one.*
 
 - **A.** The open orders, and those cancelled since yesterday
-- **B.** The orders of the last twelve months
+- **B.** The orders that came in or changed since the last run
 - **C.** The open orders, each with its state
-- **D.** The orders that came in or changed since the last run
+- **D.** The orders of the last twelve months
 
 #### Single questions
 
@@ -258,19 +258,19 @@ Read the table of tool calls I added to ARCHITECTURE.md. Don't rewrite it. Check
 <details>
 <summary>Open the answers only after you have answered them all</summary>
 
-**1. D.** One worker needs a file that it already has. A function does this today, without a review and without one more tool in everybody's list (constraint 2). (A) is right when several AI apps need the same answer. Here only the worker asks, and 200 people would get a tool that they don't need. (B) suits a short text that never changes. This table has 40,000 lines, and every call would carry them. (C) adds a service that somebody must run and repair, for one file and one user. *Domain 8, Capability Mechanism Selection. Read:* [17.5 When is a connector worth writing?](https://agentfactory.panaversity.org/building-ai-workers/connectors-and-mcp/built-in-custom-skill-or-connector/)
+**1. C.** One worker needs a file that it already has. A function does this today, without a review and without one more tool in everybody's list (constraint 2). (A) suits a short text that never changes. This table has 40,000 lines, and every call would carry them. (B) adds a service that somebody must run and repair, for one file and one user. (D) is right when several AI apps need the same answer. Here only the worker asks, and 200 people would get a tool that they don't need. *Domain 8, Capability Mechanism Selection. Read:* [17.5 When is a connector worth writing?](https://agentfactory.panaversity.org/building-ai-workers/connectors-and-mcp/built-in-custom-skill-or-connector/)
 
-**2. B.** With the MCP connector, the call comes from Anthropic's platform, and it can't get into the network (constraint 1). The worker's own program is already inside. (A) is a normal way to offer a remote server, but the company does not allow it. (C) needs less code, and it works for a server with a public HTTPS address. This one has none. (D) keeps the rule for the first server, but it puts stock data outside, and the worker would order from yesterday's numbers. *Domain 8, MCP Server Development and Integration. Read:* [22.4 Which tools can the worker see, and where does each call run?](https://agentfactory.panaversity.org/building-ai-workers/agent-sdks/tools-and-where-each-call-runs/)
+**2. C.** With the MCP connector, the call comes from Anthropic's platform, and it can't get into the network (constraint 1). The worker's own program is already inside. (A) needs less code, and it works for a server with a public HTTPS address. This one has none. (B) is a normal way to offer a remote server, but the company does not allow it. (D) keeps the rule for the first server, but it puts stock data outside, and the worker would order from yesterday's numbers. *Domain 8, MCP Server Development and Integration. Read:* [22.4 Which tools can the worker see, and where does each call run?](https://agentfactory.panaversity.org/building-ai-workers/agent-sdks/tools-and-where-each-call-runs/)
 
-**3. B.** The worker decides only if the whole company has too few. The tool can add up 900 shelves without a mistake, and the model gets two numbers. (A) is smaller than the full rows, but 900 lines still fill the context for one sum. (C) is the usual cure for a long list, and it fits when the worker needs the shelves. Here the model would read 18 pages and add them up. (D) leaves out hundreds of shelves, so the worker may order parts that the company has. *Domain 8, Tool Design and Response Shaping. Read:* [26.3 Tool-output pruning and context editing](https://agentfactory.panaversity.org/building-ai-workers/context-engineering/tool-output-pruning-and-context-editing/)
+**3. B.** The worker decides only if the whole company has too few. The tool can add up 900 shelves without a mistake, and the model gets two numbers. (A) is smaller than the full rows, but 900 lines still fill the context for one sum. (C) leaves out hundreds of shelves, so the worker may order parts that the company has. (D) is the usual cure for a long list, and it fits when the worker needs the shelves. Here the model would read 18 pages and add them up. *Domain 8, Tool Design and Response Shaping. Read:* [26.3 Tool-output pruning and context editing](https://agentfactory.panaversity.org/building-ai-workers/context-engineering/tool-output-pruning-and-context-editing/)
 
-**4. A.** It is the same part, and customers accept the new number (constraint 3). The result shows both numbers, so nothing is hidden. (B) is good help for a number that is wrong. This one is known, and the tool can answer. (C) makes the part look sold out, and the worker orders more of it from the maker. (D) is the careful choice when a new part may not fit. Here a third of all orders would wait for a person who has nothing to decide. *Domain 8, Tool Design and Response Shaping. Read:* [17.3 What should a tool say when it fails?](https://agentfactory.panaversity.org/building-ai-workers/connectors-and-mcp/errors-that-say-what-to-do-next/)
+**4. A.** It is the same part, and customers accept the new number (constraint 3). The result shows both numbers, so nothing is hidden. (B) makes the part look sold out, and the worker orders more of it from the maker. (C) is good help for a number that is wrong. This one is known, and the tool can answer. (D) is the careful choice when a new part may not fit. Here a third of all orders would wait for a person who has nothing to decide. *Domain 8, Tool Design and Response Shaping. Read:* [17.3 What should a tool say when it fails?](https://agentfactory.panaversity.org/building-ai-workers/connectors-and-mcp/errors-that-say-what-to-do-next/)
 
-**5. D.** The technician finds the box by the full name on it (constraint 1), so the card needs the name. It needs nothing else about the person (constraint 3). (A) adds a date that no card uses, and personal data goes only where a task needs it. (B) looks like a good middle way, but two patients can have the same initials, and the box shows the full name. (C) is what most teams should send, since a number can stand for a person. Here nobody could find the right box with it. *Domain 2, Application Boundary and Surface Behavior. Read:* [28.4 Least privilege for tools, data and network](https://agentfactory.panaversity.org/building-ai-workers/guardrails-and-agent-security/least-privilege/)
+**5. C.** The technician finds the box by the full name on it (constraint 1), so the card needs the name. It needs nothing else about the person (constraint 3). (A) is what most teams should send, since a number can stand for a person. Here nobody could find the right box with it. (B) looks like a good middle way, but two patients can have the same initials, and the box shows the full name. (D) adds a date that no card uses, and personal data goes only where a task needs it. *Domain 2, Application Boundary and Surface Behavior. Read:* [28.4 Least privilege for tools, data and network](https://agentfactory.panaversity.org/building-ai-workers/guardrails-and-agent-security/least-privilege/)
 
-**6. B.** The run reads all the orders for one oven plan, and it sets the planned ones to "oven". Its token needs these two rights and no more. (A) keeps customers apart when each one owns its data. Here the dentists are only names in the lab's records, and 45 separate runs can't plan one oven. (C) saves work if the job grows later. Today the worker has no reason to change a tooth or a colour. (D) is the right start for a worker that only looks. Here the worker could not set an order to "oven", and a dentist could still cancel it. *Domain 8, MCP Server Development and Integration. Read:* [28.4 Least privilege for tools, data and network](https://agentfactory.panaversity.org/building-ai-workers/guardrails-and-agent-security/least-privilege/)
+**6. B.** The run reads all the orders for one oven plan, and it sets the planned ones to "oven". Its token needs these two rights and no more. (A) is the right start for a worker that only looks. Here the worker could not set an order to "oven", and a dentist could still cancel it. (C) keeps customers apart when each one owns its data. Here the dentists are only names in the lab's records, and 45 separate runs can't plan one oven. (D) saves work if the job grows later. Today the worker has no reason to change a tooth or a colour. *Domain 8, MCP Server Development and Integration. Read:* [28.4 Least privilege for tools, data and network](https://agentfactory.panaversity.org/building-ai-workers/guardrails-and-agent-security/least-privilege/)
 
-**7. C.** The cards of yesterday are gone, and each open order needs a new one. A cancelled order gets no card and no place in the oven, so its patient's data stays out (constraint 3). (A) is right when an old card still hangs on the wall and someone must take it down. Here no old card is left, and the technicians already know. (B) holds everything, but most of it was finished long ago and only fills the context. (D) is the usual way to save tokens. It leaves out the crowns that came in earlier and still need a card and the oven. *Domain 8, Tool Design and Response Shaping. Read:* [26.3 Tool-output pruning and context editing](https://agentfactory.panaversity.org/building-ai-workers/context-engineering/tool-output-pruning-and-context-editing/)
+**7. C.** The cards of yesterday are gone, and each open order needs a new one. A cancelled order gets no card and no place in the oven, so its patient's data stays out (constraint 3). (A) is right when an old card still hangs on the wall and someone must take it down. Here no old card is left, and the technicians already know. (B) is the usual way to save tokens. It leaves out the crowns that came in earlier and still need a card and the oven. (D) holds everything, but most of it was finished long ago and only fills the context. *Domain 8, Tool Design and Response Shaping. Read:* [26.3 Tool-output pruning and context editing](https://agentfactory.panaversity.org/building-ai-workers/context-engineering/tool-output-pruning-and-context-editing/)
 
 **8. D.** The product, the worker and each person get their own identity; a worker never acts as a person. (A) the worker then acts as her, with all her rights, and her token serves every question; (B) one shared token can't say who called or for which company, and one leak exposes everyone; (C) removes the check that says who is calling, for anyone on that range. *Domain 8, MCP Server Development and Integration. Read:* [23.9 Who is the worker acting as?](https://agentfactory.panaversity.org/building-ai-workers/hosted-agents/three-identities-never-one/)
 

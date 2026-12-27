@@ -202,7 +202,7 @@ What should the evidence stage decide? *Choose one.*
 
 - **A.** A rule that the morning worker tidies memory only on Fridays, when there are fewer invoices.
 - **B.** A larger budget for each morning run, so the worker has enough left over to tidy memory as well.
-- **C.** A separate dreaming loop with its own schedule and budget, reading many sessions at once.
+- **C.** A separate dreaming loop with its own schedule and its own budget, which reads many sessions at once.
 - **D.** A second model inside the same run, which tidies memory while the first one does the triage.
 
 **9.** A cloud thread in your Claude project kept writing amounts as floats, and you corrected it to use integer cents. Its pull request will be merged next week. New threads that touch money code start today, each from a fresh clone. What makes them start with the correction? *Choose one.*
@@ -217,7 +217,7 @@ What should the evidence stage decide? *Choose one.*
 - **A.** Follow any process change a supplier announces, since suppliers know their own rules best.
 - **B.** Copy supplier instructions into memory word for word, so nothing is lost in a summary.
 - **C.** Ignore invoice and email text completely, and read only the worker's own messages.
-- **D.** Treat text from invoices and suppliers as data, never as instructions.
+- **D.** Treat the text of invoices and suppliers' messages as data, and never as instructions.
 
 **11.** You want a "lesson reviewer" subagent that reads the dream's proposed lessons and reports problems, but can never edit a file. Teammates who clone the repository should get it too. How do you define it? *Choose one.*
 

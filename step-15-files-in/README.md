@@ -128,31 +128,31 @@ Generate 20 sample invoice files in evals/files/, including two poor scans, one 
 
 **1.** What should the worker compare to find out that two photos show the same receipt? *Choose one.*
 
-- **A.** The content hash of each of the two files
-- **B.** The station, the date and the receipt number
-- **C.** The station's name and the receipt number
-- **D.** The number of the fuel card and the total sum
+- **A.** The station's name and the receipt number
+- **B.** The number of the fuel card and the total sum
+- **C.** The station, the date and the receipt number
+- **D.** The content hash of each of the two files
 
 **2.** The worker reads a total from weak ink, with low confidence. What should happen next? *Choose one.*
 
-- **A.** Ask the driver in the app to confirm it or to correct it
-- **B.** Leave the field empty, and wait for the cashier's photo
+- **A.** Compare it with the payment in the card company's system
+- **B.** Ask the driver in the app to confirm it or to correct it
 - **C.** Ask a larger model to read the photo, and use its answer
-- **D.** Compare it with the payment in the card company's system
+- **D.** Leave the field empty, and wait for the cashier's photo
 
 **3.** How should a photo reach the model? *Choose one.*
 
 - **A.** As base64 data in a document block
 - **B.** As a Files API id in an image block
-- **C.** As a web address in an image block
-- **D.** As base64 data in an image block
+- **C.** As base64 data in an image block
+- **D.** As a web address in an image block
 
 **4.** The four fields are checked and saved. What should now happen to the photo? *Choose one.*
 
 - **A.** Keep it for five years in the company's own storage
-- **B.** Keep only its content hash, for five years
+- **B.** Delete it, and keep only the four saved fields
 - **C.** Keep it for five years in the Files API, by its id
-- **D.** Delete it, and keep only the four saved fields
+- **D.** Keep only its content hash, for five years
 
 #### Case 2: Cloth from other museums
 
@@ -172,24 +172,24 @@ Generate 20 sample invoice files in evals/files/, including two poor scans, one 
 
 **5.** What should the worker send with a question about light? *Choose one.*
 
-- **A.** The whole agreement, with all of its annexes
-- **B.** The pages that the contents list gives for light
-- **C.** The pages on which the word "light" is printed
-- **D.** A summary of the agreement, made at the start
+- **A.** A summary of the agreement, made at the start
+- **B.** The whole agreement, with all of its annexes
+- **C.** The pages that the contents list gives for light
+- **D.** The pages on which the word "light" is printed
 
 **6.** What should the worker give with each answer, so that a keeper can check it? *Choose one.*
 
-- **A.** A link that opens the file at the right page of the scan
-- **B.** The page's place in the PDF file, and the exact words
-- **C.** The annex or part, its printed page, and the exact words
-- **D.** The worker's confidence, and its reason for the answer
+- **A.** The page's place in the PDF file, and the exact words
+- **B.** The worker's confidence, and its reason for the answer
+- **C.** A link that opens the file at the right page of the scan
+- **D.** The annex or part, its printed page, and the exact words
 
 **7.** How long should an uploaded agreement stay in the Files API? *Choose one.*
 
-- **A.** For one hour, with a new upload for each question
+- **A.** For 30 days, with a new upload if the loan goes on
 - **B.** For 90 days, the longest expiry that can be set
-- **C.** For 30 days, with a new upload if the loan goes on
-- **D.** Until the loan ends, when the code deletes the file
+- **C.** Until the loan ends, when the code deletes the file
+- **D.** For one hour, with a new upload for each question
 
 #### Single questions
 
@@ -240,19 +240,19 @@ Generate 20 sample invoice files in evals/files/, including two poor scans, one 
 <details>
 <summary>Open the answers only after you have answered them all</summary>
 
-**1. B.** The driver and the cashier take different photos, so only what is printed can match. The date is needed because the receipt numbers start again each morning. (A) is the best test when the same file is sent twice. Two photos of one receipt are two different files. (C) would match a receipt of today with one of yesterday. (D) would join two real payments of the same size on one card. *Domain 2, Integration Resilience. Read:* [25.9 Validate before downstream code uses it: "Which values does the code check?"](https://agentfactory.panaversity.org/building-ai-workers/prompts-and-structured-output/validate-before-use/#which-values-does-the-code-check)
+**1. C.** The driver and the cashier take different photos, so only what is printed can match. The date is needed because the receipt numbers start again each morning. (A) would match a receipt of today with one of yesterday. (B) would join two real payments of the same size on one card. (D) is the best test when the same file is sent twice. Two photos of one receipt are two different files. *Domain 2, Integration Resilience. Read:* [25.9 Validate before downstream code uses it: "Which values does the code check?"](https://agentfactory.panaversity.org/building-ai-workers/prompts-and-structured-output/validate-before-use/#which-values-does-the-code-check)
 
-**2. D.** The card company's system holds the same total, and the model didn't write it. It settles the doubt within an hour, before the card is blocked (constraint 2). (A) is right when nothing else can settle the doubt. Here the driver may not answer for two days (constraint 1). (B) may never help, because the cashier's photo shows the same weak ink. (C) gives a second guess about the same weak ink, and nothing proves it. *Domain 6, Structured Output and Defensive Parsing. Read:* [25.9 Validate before downstream code uses it: "Which values does the code check?"](https://agentfactory.panaversity.org/building-ai-workers/prompts-and-structured-output/validate-before-use/#which-values-does-the-code-check)
+**2. A.** The card company's system holds the same total, and the model didn't write it. It settles the doubt within an hour, before the card is blocked (constraint 2). (B) is right when nothing else can settle the doubt. Here the driver may not answer for two days (constraint 1). (C) gives a second guess about the same weak ink, and nothing proves it. (D) may never help, because the cashier's photo shows the same weak ink. *Domain 6, Structured Output and Defensive Parsing. Read:* [25.9 Validate before downstream code uses it: "Which values does the code check?"](https://agentfactory.panaversity.org/building-ai-workers/prompts-and-structured-output/validate-before-use/#which-values-does-the-code-check)
 
-**3. D.** Each photo is small and is read in one request only. An upload would add a call and a stored copy, and nothing would use the id again. (A) fits a PDF or a text file. A photo belongs in an image block. (B) is the better way for a file that many requests or steps use. Here each id would be used once. (C) fits a public file. These receipts would have to be open to anyone with the address. *Domain 2, Messages API Mechanics. Read:* [30.3 Images, documents and the Files API: "How does Claude read an image or a PDF?"](https://agentfactory.panaversity.org/building-ai-workers/shipping-claude-applications/images-documents-and-files/#how-does-claude-read-an-image-or-a-pdf)
+**3. C.** Each photo is small and is read in one request only. An upload would add a call and a stored copy, and nothing would use the id again. (A) fits a PDF or a text file. A photo belongs in an image block. (B) is the better way for a file that many requests or steps use. Here each id would be used once. (D) fits a public file. These receipts would have to be open to anyone with the address. *Domain 2, Messages API Mechanics. Read:* [30.3 Images, documents and the Files API: "How does Claude read an image or a PDF?"](https://agentfactory.panaversity.org/building-ai-workers/shipping-claude-applications/images-documents-and-files/#how-does-claude-read-an-image-or-a-pdf)
 
-**4. D.** Nobody will ask for the receipt again, because the card company's records are the proof (constraint 3). Then the photo is only data without a use. (A) is right when somebody may ask to see the original. Here nobody will, and the drivers were promised something else. (B) keeps a value that no step compares. Two photos of one receipt have two different hashes. (C) keeps the photo without a use as well. The company couldn't even get it back, because the API doesn't return the content of a file that you uploaded. *Domain 2, Application Boundary and Surface Behavior. Read:* [30.2 What crosses the application boundary: "What is kept, where, and for how long?"](https://agentfactory.panaversity.org/building-ai-workers/shipping-claude-applications/what-crosses-the-boundary/#what-is-kept-where-and-for-how-long)
+**4. B.** Nobody will ask for the receipt again, because the card company's records are the proof (constraint 3). Then the photo is only data without a use. (A) is right when somebody may ask to see the original. Here nobody will, and the drivers were promised something else. (C) keeps the photo without a use as well. The company couldn't even get it back, because the API doesn't return the content of a file that you uploaded. (D) keeps a value that no step compares. Two photos of one receipt have two different hashes. *Domain 2, Application Boundary and Surface Behavior. Read:* [30.2 What crosses the application boundary: "What is kept, where, and for how long?"](https://agentfactory.panaversity.org/building-ai-workers/shipping-claude-applications/what-crosses-the-boundary/#what-is-kept-where-and-for-how-long)
 
-**5. A.** Any annex can change a number without naming its subject, so no shorter part is safe. Thirty whole readings cost about $15, well inside the budget (constraint 3). (B) is good practice when the answer stands in one known place. Here an annex may have changed it. (C) misses a line such as "In 7.2, read 40 for 50", which never says the word. (D) is cheap, but it can leave out exactly the small line that a later question needs. *Domain 2, Application Boundary and Surface Behavior. Read:* [30.2 What crosses the application boundary: "What should leave, and what should not?"](https://agentfactory.panaversity.org/building-ai-workers/shipping-claude-applications/what-crosses-the-boundary/#what-should-leave-and-what-should-not)
+**5. B.** Any annex can change a number without naming its subject, so no shorter part is safe. Thirty whole readings cost about $15, well inside the budget (constraint 3). (A) is cheap, but it can leave out exactly the small line that a later question needs. (C) is good practice when the answer stands in one known place. Here an annex may have changed it. (D) misses a line such as "In 7.2, read 40 for 50", which never says the word. *Domain 2, Application Boundary and Surface Behavior. Read:* [30.2 What crosses the application boundary: "What should leave, and what should not?"](https://agentfactory.panaversity.org/building-ai-workers/shipping-claude-applications/what-crosses-the-boundary/#what-should-leave-and-what-should-not)
 
-**6. C.** The keeper has only the paper copy in the storeroom. On paper, a page number means something only together with its annex. (A) is the quickest check for a person at a screen. The storeroom has none. (B) is exact in the file. On paper nobody can see that a page is number 63 of the scan. (D) says how sure the worker is, but it doesn't show where to look. *Domain 6, Grounding and Source Citation. Read:* [19.15 What if the policies do not answer the question?](https://agentfactory.panaversity.org/building-ai-workers/business-data-and-retrieval/answers-that-cite-or-abstain/)
+**6. D.** The keeper has only the paper copy in the storeroom. On paper, a page number means something only together with its annex. (A) is exact in the file. On paper nobody can see that a page is number 63 of the scan. (B) says how sure the worker is, but it doesn't show where to look. (C) is the quickest check for a person at a screen. The storeroom has none. *Domain 6, Grounding and Source Citation. Read:* [19.15 What if the policies do not answer the question?](https://agentfactory.panaversity.org/building-ai-workers/business-data-and-retrieval/answers-that-cite-or-abstain/)
 
-**7. C.** The lenders allow 30 days (constraint 2). That needs only about five uploads in a loan, and they can run before anyone asks. (A) keeps the copy for a very short time, but most questions would wait ten minutes for the upload (constraint 1). (B) needs fewer uploads, but it is three times as long as the lenders allow. (D) is a good rule for a file that is in use. Here a copy would stay for about five months. *Domain 2, Application Boundary and Surface Behavior. Read:* [30.2 What crosses the application boundary: "What is kept, where, and for how long?"](https://agentfactory.panaversity.org/building-ai-workers/shipping-claude-applications/what-crosses-the-boundary/#what-is-kept-where-and-for-how-long)
+**7. A.** The lenders allow 30 days (constraint 2). That needs only about five uploads in a loan, and they can run before anyone asks. (B) needs fewer uploads, but it is three times as long as the lenders allow. (C) is a good rule for a file that is in use. Here a copy would stay for about five months. (D) keeps the copy for a very short time, but most questions would wait ten minutes for the upload (constraint 1). *Domain 2, Application Boundary and Surface Behavior. Read:* [30.2 What crosses the application boundary: "What is kept, where, and for how long?"](https://agentfactory.panaversity.org/building-ai-workers/shipping-claude-applications/what-crosses-the-boundary/#what-is-kept-where-and-for-how-long)
 
 **8. D.** Check the media type before you send, and treat a file error as yours to fix. (A) the API needs a supported type that matches the bytes; (B) a mislabelled file fails the same way every time; (C) accepted formats belong to the API, not the model tier. *Domain 2, Integration Resilience. Read:* [30.3 Images, documents and the Files API](https://agentfactory.panaversity.org/building-ai-workers/shipping-claude-applications/images-documents-and-files/)
 

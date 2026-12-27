@@ -234,10 +234,10 @@ What should the team do next? *Choose one.*
 - **C.** Ask developers not to change the shared file without first telling the rest of the team about it.
 - **D.** Let each run read only its own environment's configuration, pinned apart.
 
-**11.** A team runs its Claude evaluation as a pull-request check, with the production API key in the workflow. Anyone can open a pull request from a fork. What is the risk, and the fix? *Choose one.*
+**11.** A team runs its Claude evaluation as a pull-request check, and its workflow gives the production API key to every pull request. Anyone can open a pull request from a fork. What is the risk, and the fix? *Choose one.*
 
 - **A.** None, since the key is stored as an encrypted repository secret and is masked whenever it appears in the workflow's logs.
-- **B.** Code from a fork could misuse the key; give pull-request checks no key, and keep the suite required.
+- **B.** Code from a fork could misuse the key; give the checks of pull requests no key, and run the live suite only after a review.
 - **C.** The risk is cost, so cap the key's spending at a low amount each month and accept the rest.
 - **D.** The risk is speed, so run the check only on the main branch after each merge.
 
@@ -248,7 +248,7 @@ What should the team do next? *Choose one.*
 - **C.** Run the full test suite against staging, and treat a passing suite as proof the runbook works.
 - **D.** Ask the model to review the runbook against its own knowledge of the platform's errors and limits.
 
-**13.** Claude must never run `npm run pay:live`, which sends real supplier payments, in any local Code tab session on this repository, however a prompt is worded. Which control actually enforces that? *Choose one.*
+**13.** Claude must never run `npm run pay:live`, which sends real supplier payments, in any local Code tab session on this repository, however a prompt is worded. Which control blocks this command? *Choose one.*
 
 - **A.** A `SessionStart` hook that prints a warning about live payments into every new session's context.
 - **B.** A `PostToolUse` hook on Bash that exits with code 2 when the command matches, and logs the attempt.
@@ -280,7 +280,7 @@ What should the team do next? *Choose one.*
 
 **10. D.** Let each run read only the configuration written for it; set every default that loads files to empty and pin what may change. (A) makes production depend on whoever set the variable last; (B) still lets one edit change all three environments together; (C) relies on a habit instead of separating the environments. *Domain 2, Configuration and SDLC Integration. Read:* [30.5 Configuration that travels](https://agentfactory.panaversity.org/building-ai-workers/shipping-claude-applications/configuration-that-travels/)
 
-**11. B.** Make the check required beside the suite, and give the pull request's checks no key. (A) a pull request's own code can use the key while the job runs; (C) limits spend but still hands a production key to strangers' code; (D) stops checking pull requests, which is what the check is for. *Domain 2, Configuration and SDLC Integration. Read:* [30.7 Claude in CI and the release pipeline](https://agentfactory.panaversity.org/building-ai-workers/shipping-claude-applications/claude-in-ci/)
+**11. B.** Make the check required beside the suite, and give the pull request's checks no key. The live suite needs one, so it runs after a person has read the change. (A) a pull request's own code can use the key while the job runs; (C) limits spend but still hands a production key to strangers' code; (D) stops checking pull requests, which is what the check is for. *Domain 2, Configuration and SDLC Integration. Read:* [30.7 Claude in CI and the release pipeline](https://agentfactory.panaversity.org/building-ai-workers/shipping-claude-applications/claude-in-ci/)
 
 **12. A.** The way to know that a recovery works is to cause the fault on purpose and run it. The lesson does the same with a guard: make it fail once to prove it. (B) reading is not recovering; gaps show up only when the steps are run; (C) a passing suite tests the code, not whether people can follow the runbook through a fault; (D) checks the text, not whether the team can recover. *Domain 2, Integration Resilience. Read:* [28.6 Fail closed](https://agentfactory.panaversity.org/building-ai-workers/guardrails-and-agent-security/fail-closed/)
 

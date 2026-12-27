@@ -126,38 +126,38 @@ Run two simulated weeks of Multan's work: scheduled runs, webhooks, approvals by
 
 **1.** The chief can write the right order for 30 of the 2,000 reports from last year. Which 30 should Ceibo pick for the golden set? *Choose one.*
 
-- **A.** 15 with a brake or tyre fault, and 15 others
-- **B.** 30 at random, from all the months of the year
-- **C.** 30 that the worker says it is least sure about
-- **D.** 30 with the small faults that come most often
+- **A.** 30 at random, from all the months of the year
+- **B.** 15 with a brake or tyre fault, and 15 others
+- **C.** 30 with the small faults that come most often
+- **D.** 30 that the worker says it is least sure about
 
 **2.** After week one, the chief says that every brake and tyre order was right when a mechanic got it. What must be added, so that the owner can judge the first target? *Choose one.*
 
-- **A.** The chief notes each order that they change, and the reason
-- **B.** A second model compares each order with its report
-- **C.** The chief reads the reports that led to no such order
-- **D.** The worker says for each order how sure it is
+- **A.** The worker says for each order how sure it is
+- **B.** The chief reads the reports that led to no such order
+- **C.** The chief notes each order that they change, and the reason
+- **D.** A second model compares each order with its report
 
 **3.** An engineer wants to find out whether a smaller, cheaper model would do. When should Ceibo test that? *Choose one.*
 
-- **A.** After the pilot, on the reports that it has collected
-- **B.** Before the pilot, on the chief's 30 answered reports
-- **C.** In week two, on the reports with small faults only
-- **D.** During the pilot, on every second report that arrives
+- **A.** In week two, on the reports with small faults only
+- **B.** During the pilot, on every second report that arrives
+- **C.** Before the pilot, on the chief's 30 answered reports
+- **D.** After the pilot, on the reports that it has collected
 
 **4.** From six separate reports about lamps, the worker learns that this workshop wants a broken lamp and its bulb in one order, not in two. The test run is clean. Who must approve the lesson before it is published? *Choose one.*
 
-- **A.** The owner, who decides about the contract
-- **B.** The workshop chief, who knows how the shop works
-- **C.** Ceibo's engineer, who knows the worker best
-- **D.** Nobody, because the evidence is strong enough
+- **A.** The workshop chief, who knows how the shop works
+- **B.** Ceibo's engineer, who knows the worker best
+- **C.** Nobody, because the evidence is strong enough
+- **D.** The owner, who decides about the contract
 
 **5.** The pilot is over. No brake or tyre fault was missed, and the chief needed three minutes for an order. But one small order in six was wrong. What should Ceibo's report advise? *Choose one.*
 
-- **A.** Sign now, with the wrong small orders and their cost shown
-- **B.** Wait with the contract, and repeat the pilot on a larger model
-- **C.** Sign now for small faults, and keep brakes and tyres by hand
-- **D.** Go on with the pilot until the small orders are right
+- **A.** Wait with the contract, and repeat the pilot on a larger model
+- **B.** Sign now, with the wrong small orders and their cost shown
+- **C.** Go on with the pilot until the small orders are right
+- **D.** Sign now for small faults, and keep brakes and tyres by hand
 
 #### Single questions
 
@@ -201,15 +201,15 @@ Run two simulated weeks of Multan's work: scheduled runs, webhooks, approvals by
 <details>
 <summary>Open the answers only after you have answered all ten</summary>
 
-**1. A.** The contract depends on brake and tyre faults (constraint 1). A random 30 would hold only about four of them, too few to show whether the worker misses any. (B) looks like the real work, and is right when the owner judges all reports together. (C) misses the reports where the worker is sure and wrong, and those are the dangerous ones here. (D) tests the part that costs an hour when it goes wrong, and leaves out the part that decides. *Domain 4, Evaluation Design. Read:* [24.2 Golden sets, written with the expert](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/golden-sets/)
+**1. B.** The contract depends on brake and tyre faults (constraint 1). A random 30 would hold only about four of them, too few to show whether the worker misses any. (A) looks like the real work, and is right when the owner judges all reports together. (C) tests the part that costs an hour when it goes wrong, and leaves out the part that decides. (D) misses the reports where the worker is sure and wrong, and those are the dangerous ones here. *Domain 4, Evaluation Design. Read:* [24.2 Golden sets, written with the expert](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/golden-sets/)
 
-**2. A.** The chief corrects a wrong order on the spot. So a fault that the worker missed looks like a good order in the end, and nobody can count it. The target is about what the worker missed. (B) adds a model's opinion to a comparison that the chief makes for every order. What is missing is a record of the result. (C) finds missed faults when the chief sees only the orders. Here they already read every report. (D) shows where the worker has doubts, but not what it missed. It can be sure and wrong. *Domain 4, Evaluation Design. Read:* [24.1 From a quality goal to a measure](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/from-a-quality-goal-to-a-measure/)
+**2. C.** The chief corrects a wrong order on the spot. So a fault that the worker missed looks like a good order in the end, and nobody can count it. The target is about what the worker missed. (A) shows where the worker has doubts, but not what it missed. It can be sure and wrong. (B) finds missed faults when the chief sees only the orders. Here they already read every report. (D) adds a model's opinion to a comparison that the chief makes for every order. What is missing is a record of the result. *Domain 4, Evaluation Design. Read:* [24.1 From a quality goal to a measure](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/from-a-quality-goal-to-a-measure/)
 
-**3. A.** All 120 reports cost about 36 dollars of the 900, so cost doesn't bind in this pilot. The two targets do. Afterwards there are 120 more reports to test on, and no contract at risk. (B) is the right order when the present model costs too much for the price. Here the answers come on the last evening, and that evening is needed to test the worker that will do the pilot. (C) changes the worker in the middle of its test, and nobody knows that a report has only a small fault before it has been read. (D) measures two workers at once, and a fault missed by the smaller model ends the contract. *Domain 5, Model Tier Selection and Release Planning. Read:* [29.4 The binding constraint, and writing the justification](https://agentfactory.panaversity.org/building-ai-workers/model-selection-and-cost/the-binding-constraint/)
+**3. D.** All 120 reports cost about 36 dollars of the 900, so cost doesn't bind in this pilot. The two targets do. Afterwards there are 120 more reports to test on, and no contract at risk. (A) changes the worker in the middle of its test, and nobody knows that a report has only a small fault before it has been read. (B) measures two workers at once, and a fault missed by the smaller model ends the contract. (C) is the right order when the present model costs too much for the price. Here the answers come on the last evening, and that evening is needed to test the worker that will do the pilot. *Domain 5, Model Tier Selection and Release Planning. Read:* [29.4 The binding constraint, and writing the justification](https://agentfactory.panaversity.org/building-ai-workers/model-selection-and-cost/the-binding-constraint/)
 
-**4. D.** The lesson changes only orders for lamps, and it has six independent cases and a clean run. By the agreed rule, Ceibo publishes it without a person (constraint 3). (A) asks a person who has the authority, and who doesn't write or read these orders. (B) is right for a lesson that can change an order for brakes or tyres. A person who must approve every small lesson soon approves them all without reading. (C) asks someone who can test the worker, and the clean run has already done that. *PCDV-F only (Chapter 31, not on CCDV-F). Read:* [31.7 Who approves: tiers by risk: "What are the three tiers?"](https://agentfactory.panaversity.org/building-ai-workers/self-improving-ai-workers/who-approves-tiers-by-risk/#what-are-the-three-tiers)
+**4. C.** The lesson changes only orders for lamps, and it has six independent cases and a clean run. By the agreed rule, Ceibo publishes it without a person (constraint 3). (A) is right for a lesson that can change an order for brakes or tyres. A person who must approve every small lesson soon approves them all without reading. (B) asks someone who can test the worker, and the clean run has already done that. (D) asks a person who has the authority, and who doesn't write or read these orders. *PCDV-F only (Chapter 31, not on CCDV-F). Read:* [31.7 Who approves: tiers by risk: "What are the three tiers?"](https://agentfactory.panaversity.org/building-ai-workers/self-improving-ai-workers/who-approves-tiers-by-risk/#what-are-the-three-tiers)
 
-**5. A.** Both targets that were agreed before the start are met (constraint 1). The wrong small orders are a known cost of an hour each, so the owner should see them and can decide with them. (B) spends another three weeks on a question that nobody asked before the start. (C) turns the result around. The brakes and tyres went well, and the small faults did not. (D) is right when small orders are part of the agreed targets. Here it changes the test after the result is known. *PCDV-F only (From Skills to Income, not on CCDV-F). Read:* [Starting an AI-native services firm](https://agentfactory.panaversity.org/from-skills-to-income/starting-an-ai-native-services-firm/)
+**5. B.** Both targets that were agreed before the start are met (constraint 1). The wrong small orders are a known cost of an hour each, so the owner should see them and can decide with them. (A) spends another three weeks on a question that nobody asked before the start. (C) is right when small orders are part of the agreed targets. Here it changes the test after the result is known. (D) turns the result around. The brakes and tyres went well, and the small faults did not. *PCDV-F only (From Skills to Income, not on CCDV-F). Read:* [Starting an AI-native services firm](https://agentfactory.panaversity.org/from-skills-to-income/starting-an-ai-native-services-firm/)
 
 **6. B.** A new company is configuration, never code: one script creates it, and the same tests run with it included. (A) still a code change per client, with merge conflicts to match; (C) flags in code grow with every client and still need a deploy; (D) copies drift apart and every fix must be made many times. *Domain 2, Configuration and SDLC Integration. Read:* [18.14 How does a company come in, change and leave?](https://agentfactory.panaversity.org/building-ai-workers/securing-connectors/a-companys-life/)
 

@@ -201,14 +201,14 @@ Run the golden set through the PaymentRun Workflow and compare it with step 10's
 - **A.** Keep all five, as the split has shown on the golden set that it is worth its cost.
 - **B.** Move all five to a smaller model, so that the split costs about as much as one agent.
 - **C.** Add a sixth subagent that checks the other five, as each split has raised accuracy.
-- **D.** Fold in one subagent at a time, and keep it only if the score falls without it.
+- **D.** Fold in one subagent at a time, and keep a subagent only if the score falls without it.
 
 **8.** A research orchestrator's subagents each return their full working transcripts. After a few subagents, the orchestrator's context is full, and its final report drops findings. What should the subagents return? *Choose one.*
 
 - **A.** The full transcript, but compressed, so that the orchestrator can rebuild the details when needed.
 - **B.** The transcript of only the last five turns, since that is where the subagent's conclusions are.
 - **C.** Nothing, while writing their findings to a shared file the orchestrator reads only at the very end.
-- **D.** A short answer in a fixed form that code can test against the subagent's own tool results.
+- **D.** A short answer in a fixed form, which code can test against what the subagent's own tools returned.
 
 **9.** In a claims system, a triage agent passes a disputed claim to a review agent, which passes it back as "needs triage", over and over until the budget runs out. What is the right diagnosis and fix? *Choose one.*
 

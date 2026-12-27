@@ -146,31 +146,31 @@ Give every failure a named cause from a short list we agree on. Run each high-ri
 
 **1.** The team sets a separate target for each kind of mistake. Which kind should have the strictest one? *Choose one.*
 
-- **A.** A normal letter that is marked urgent
-- **B.** A note to a patient that isn't clear
-- **C.** An urgent letter that is marked normal
-- **D.** A normal letter with a wrong department
+- **A.** A note to a patient that isn't clear
+- **B.** An urgent letter that is marked normal
+- **C.** A normal letter with a wrong department
+- **D.** A normal letter that is marked urgent
 
 **2.** The team also wants to know how clear the notes to patients are. What is the best way to measure it? *Choose one.*
 
-- **A.** Let a second model mark each note with a rubric
-- **B.** Let code check each note's length and its words
+- **A.** Let a doctor mark ten of the notes every month
+- **B.** Let a second model mark each note with a rubric
 - **C.** Let the nurse give each note a mark while reading it
-- **D.** Let a doctor mark ten of the notes every month
+- **D.** Let code check each note's length and its words
 
 **3.** For six letters about dizziness, the two doctors gave different labels. Which label should the golden set hold? *Choose one.*
 
-- **A.** The label of a third doctor, who reads all six
-- **B.** The label that Dr. Roy gave to each letter
-- **C.** Both labels, with either counted as right
+- **A.** The label that Dr. Roy gave to each letter
+- **B.** Both labels, with either counted as right
+- **C.** The label of a third doctor, who reads all six
 - **D.** No label, until the two doctors agree
 
 **4.** A pull request adds one entry to `departments.json`. It changes no code, no prompt file and no model. What should CI run? *Choose one.*
 
-- **A.** A test that the file is valid and has no double entries
-- **B.** The whole golden set, with live calls to the model
+- **A.** The letters for the new department, with live calls
+- **B.** A test that the file is valid and has no double entries
 - **C.** The whole golden set, on the answers recorded last time
-- **D.** The letters for the new department, with live calls
+- **D.** The whole golden set, with live calls to the model
 
 #### Case 2: Returned parts in Surabaya
 
@@ -189,14 +189,14 @@ Give every failure a named cause from a short list we agree on. Run each high-ri
 
 - **A.** When at least one of the three answers is right
 - **B.** When all three of the answers are right
-- **C.** When two or more of the answers are right
-- **D.** When the first of the three answers is right
+- **C.** When the first of the three answers is right
+- **D.** When two or more of the answers are right
 
 **6.** The team needs 60 more cases for the second job by tomorrow. Wulan, who knows the rules best, has one hour. Where should the cases come from? *Choose one.*
 
-- **A.** Real returns since January, with the staff's decisions
-- **B.** Real returns since August, with the staff's decisions
-- **C.** Real returns since August, with the worker's decisions
+- **A.** Real returns since August, with the worker's decisions
+- **B.** Real returns since January, with the staff's decisions
+- **C.** Real returns since August, with the staff's decisions
 - **D.** New cases written by a model, with Wulan's labels
 
 **7.** A golden case for the second job fails.
@@ -214,10 +214,10 @@ answer         refuse, reason: TOO_LATE
 
 Where should the team make the correction? *Choose one.*
 
-- **A.** In the label of this case in the golden set
-- **B.** In the code that sets the customer type
-- **C.** In the prompt line about the time limits
-- **D.** In the tool that returns the date of the order
+- **A.** In the code that sets the customer type
+- **B.** In the prompt line about the time limits
+- **C.** In the tool that returns the date of the order
+- **D.** In the label of this case in the golden set
 
 #### Single questions
 
@@ -275,19 +275,19 @@ Where should the team make the correction? *Choose one.*
 <details>
 <summary>Open the answers only after you have answered them all</summary>
 
-**1. A.** Nobody looks again at a letter that is marked urgent, and another patient loses a place (constraint 2). A mistake in the other direction is found within an hour (constraint 1). (B) is corrected before it leaves, because a nurse reads every note. (C) is the worst mistake in most clinics. Here a nurse reads each of these letters within the hour. (D) matters, but a nurse reads each of these letters within the hour and can correct the department. *Domain 4, Evaluation Design. Read:* [24.1 From a quality goal to a measure](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/from-a-quality-goal-to-a-measure/)
+**1. D.** Nobody looks again at a letter that is marked urgent, and another patient loses a place (constraint 2). A mistake in the other direction is found within an hour (constraint 1). (A) is corrected before it leaves, because a nurse reads every note. (B) is the worst mistake in most clinics. Here a nurse reads each of these letters within the hour. (C) matters, but a nurse reads each of these letters within the hour and can correct the department. *Domain 4, Evaluation Design. Read:* [24.1 From a quality goal to a measure](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/from-a-quality-goal-to-a-measure/)
 
-**2. C.** There are about eight notes a day, and a nurse already reads each one. The nurse's mark costs seconds, and it is the judgment that a model judge would have to copy. (A) is the right tool for many texts that nobody reads. Here it adds calls and calibration, and gives a weaker mark than the nurse's. (B) is cheap and exact, but a short note with simple words can still be unclear. (D) sees ten notes of about 240, while the nurse sees them all. *Domain 4, Evaluation Design. Read:* [24.4 LLM-as-judge: a rubric and a separate model](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/llm-as-judge/)
+**2. C.** There are about eight notes a day, and a nurse already reads each one. The nurse's mark costs seconds, and it is the judgment that a model judge would have to copy. (A) sees ten notes of about 240, while the nurse sees them all. (B) is the right tool for many texts that nobody reads. Here it adds calls and calibration, and gives a weaker mark than the nurse's. (D) is cheap and exact, but a short note with simple words can still be unclear. *Domain 4, Evaluation Design. Read:* [24.4 LLM-as-judge: a rubric and a separate model](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/llm-as-judge/)
 
-**3. B.** The question is already settled: since September, Dr. Roy's list is the clinic's written rule. The labels must follow the rule that the worker has to follow. (A) adds one more opinion to a question that a written rule already answers. (C) lets the worker pass with either answer, so these letters test nothing. (D) is right while the rule is open, because the doctors must settle it first. Here the clinic has settled it. *Domain 4, Evaluation Design. Read:* [24.2 Golden sets, written with the expert](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/golden-sets/)
+**3. A.** The question is already settled: since September, Dr. Roy's list is the clinic's written rule. The labels must follow the rule that the worker has to follow. (B) lets the worker pass with either answer, so these letters test nothing. (C) adds one more opinion to a question that a written rule already answers. (D) is right while the rule is open, because the doctors must settle it first. Here the clinic has settled it. *Domain 4, Evaluation Design. Read:* [24.2 Golden sets, written with the expert](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/golden-sets/)
 
-**4. B.** The list is part of every request, so this change gives the model a new text for each letter. Only a live run on the whole set shows what that does. (A) finds a broken file, but not a letter that now goes to the wrong department. (C) is right for changes that don't touch what the model reads. Old answers can't show how the model uses a longer list. (D) shows whether the new entry works, but not whether it draws letters away from the others. *Domain 4, Evaluation Design. Read:* [24.3 Behavioral checks and regression tests in CI](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/checks-and-regression-tests-in-ci/)
+**4. D.** The list is part of every request, so this change gives the model a new text for each letter. Only a live run on the whole set shows what that does. (A) shows whether the new entry works, but not whether it draws letters away from the others. (B) finds a broken file, but not a letter that now goes to the wrong department. (C) is right for changes that don't touch what the model reads. Old answers can't show how the model uses a longer list. *Domain 4, Evaluation Design. Read:* [24.3 Behavioral checks and regression tests in CI](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/checks-and-regression-tests-in-ci/)
 
-**5. A.** The staff see all three answers and recognize the right one, so one right answer is enough for the desk. The score should measure what the work needs. (B) is the rule for work where each single run counts, such as an answer that goes straight to a payment. (C) fits a system that lets the majority decide. Here a person decides, with the part in their hand. (D) measures one run, but the desk never depends on one run. *Domain 4, Evaluation Design. Read:* [24.6 Metrics you can defend](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/metrics-you-can-defend/)
+**5. A.** The staff see all three answers and recognize the right one, so one right answer is enough for the desk. The score should measure what the work needs. (B) is the rule for work where each single run counts, such as an answer that goes straight to a payment. (C) measures one run, but the desk never depends on one run. (D) fits a system that lets the majority decide. Here a person decides, with the part in their hand. *Domain 4, Evaluation Design. Read:* [24.6 Metrics you can defend](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/metrics-you-can-defend/)
 
-**6. B.** Two people have already checked each of these decisions, and since August there are more than 1,000 of them under the present rule (constraint 1). (A) gives more variety, and it would be better if the rule had stayed the same. The decisions before August follow the old limit. (C) makes the worker its own judge. The set would confirm its mistakes. (D) is a sound way when there are no checked cases. Sixty new labels in an hour leave Wulan one minute for each. *Domain 4, Evaluation Design. Read:* [24.2 Golden sets, written with the expert](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/golden-sets/)
+**6. C.** Two people have already checked each of these decisions, and since August there are more than 1,000 of them under the present rule (constraint 1). (A) makes the worker its own judge. The set would confirm its mistakes. (B) gives more variety, and it would be better if the rule had stayed the same. The decisions before August follow the old limit. (D) is a sound way when there are no checked cases. Sixty new labels in an hour leave Wulan one minute for each. *Domain 4, Evaluation Design. Read:* [24.2 Golden sets, written with the expert](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/golden-sets/)
 
-**7. B.** Number 7208 is a workshop (constraint 2), but the request calls it private. The part came back after 48 days, so the model gave the right answer to a wrong request. (A) is right when the label breaks the present rule. A workshop has 90 days, so "refund" is correct. (C) is the place when the request is right and the answer is still wrong. Here the model applied 30 days to a "private" customer, as it was told. (D) would matter if the date were wrong, but nothing here speaks against it. *Domain 4, Failure-Mode Diagnosis. Read:* [24.8 Integration layer or model output](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/integration-layer-or-model-output/)
+**7. A.** Number 7208 is a workshop (constraint 2), but the request calls it private. The part came back after 48 days, so the model gave the right answer to a wrong request. (B) is the place when the request is right and the answer is still wrong. Here the model applied 30 days to a "private" customer, as it was told. (C) would matter if the date were wrong, but nothing here speaks against it. (D) is right when the label breaks the present rule. A workshop has 90 days, so "refund" is correct. *Domain 4, Failure-Mode Diagnosis. Read:* [24.8 Integration layer or model output](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/integration-layer-or-model-output/)
 
 **8. B.** Report agreement on the expert's passes and fails apart, on held-out answers, and change the rubric, never her marks. (A) change the rubric, never her marks; she is the standard the judge is measured against; (C) an overall figure hides that it misses most of the failures the expert found; (D) a larger set measures the same blind spot more precisely without fixing it. *Domain 4, Evaluation Design. Read:* [24.5 Calibrating the judge against human labels](https://agentfactory.panaversity.org/building-ai-workers/evaluating-ai-workers/calibrating-the-judge/)
 

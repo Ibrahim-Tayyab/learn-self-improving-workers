@@ -262,7 +262,7 @@ Your work stays in your own fork. Never open a pull request to the bootcamp's re
 - **Peer check: try to break a classmate's worker.** You swap seats: read your classmate's trace and `run.md`, try a run for another company, try an action that should need approval, and read their diff. Tell them what you found before they commit.
 - **Practice questions are home work.** No class time goes to them. At home you answer each one on your own first; then the practice-questions skill marks it from the key, explains it and answers your questions.
 - **Every class ends with a check and a commit.** Before the class ends, ask the work-checker skill, in the step's thread, to check the step, then commit and push the work done in class in GitHub Desktop. If you need more time, agree a completion plan with your instructor. Each finished step is tagged `step-NN-done`.
-- **The rest is done at home,** as the workspace's **Home work after class N** lists it: what the class didn't finish, the run evidence, the step's practice questions (on your own first, then the skill), the reflection in `NOTES.md`, a check with the work-checker skill before you tag, and the reading for the next class. Plan about 5 to 8 hours a week on average ([your home work budget](semester-edition.md#your-home-work-budget)).
+- **The rest is done at home,** as the workspace's **Home work after class N** lists it: what the class didn't finish, the run evidence, the step's practice questions (on your own first, on the step's practice page or with the skill), the reflection in `NOTES.md`, a check with the work-checker skill before you tag, and the reading for the next class. Plan about 5 to 8 hours a week on average ([your home work budget](semester-edition.md#your-home-work-budget)).
 - **Help fades as your skill grows.** In classes 1 to 3 the instructor runs the first prompt of each step and reviews the plan with you on the projector. In classes 4 to 9 you run the prompts and the instructor reviews your plans. In classes 10 to 18 you challenge and adapt the prompts, and in classes 19 and 20 you work on your own, from a brief.
 
 <picture>
@@ -329,7 +329,7 @@ Most classes take the **normal track**: the 20 classes in this guide. If you alr
 **The rules that keep it honest:**
 
 - **Same gates.** A fast-track step is graded exactly like a normal one, with the three gates, the defences and the automatic-fail list.
-- **The 80 percent rule.** After each step, answer its practice questions on your own, before the skill or the answers show you anything. Each step needs 80 percent or better; if you score lower, read the lessons your misses point to before the next fast class.
+- **The 80 percent rule.** After each step, answer its practice questions on your own, before the page, the skill or the answers show you anything. Each step needs 80 percent or better; if you score lower, read the lessons your misses point to before the next fast class.
 - **Nothing moves on unpushed.** A fast class starts only from your last step tagged and pushed, with its tests passing.
 - **Moving back is normal.** If a step is returned incomplete, or two steps score below 80 percent on their practice questions, you move to the normal track at the next milestone. Nothing is lost: your steps and grades stay, and you join the class that comes next.
 

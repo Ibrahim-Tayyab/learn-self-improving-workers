@@ -2,7 +2,7 @@
 
 > 📝 **Read this first.** A full-length practice exam in the style of Anthropic's [Claude Certified Developer: Foundations exam guide, version 1.1](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf): 70 scenario questions in 120 minutes, spread across the guide's eight domains in its weights. About half of the questions are on eight cases, three to five on each, and the others stand alone. A case holds for the questions under it, down to the next heading, and it often decides between two options that are both good practice: look for the fact or the constraint that settles it. Claude wrote it for this bootcamp and checked each key against the book, but an exam expert has not yet reviewed it, so if you think a key is wrong, check the book section it names and [create an issue](https://github.com/panaversity/learn-self-improving-workers/issues). It is not the real exam or a copy of it.
 
-**How to sit it.** One sitting, a 120-minute clock and no notes, on paper with every AI app closed, on [its own page](https://panaversity.github.io/learn-self-improving-workers/practice/mock-a.html), which keeps the time and shows no answer before the end, or in the [practice-questions skill](../../docs/practice-questions.md)'s timed mode, which shows one question at a time and gives no verdict and no help until you finish (step 28, instruction 4). Each question says how many answers to choose. On paper, write your answers on paper or in a plain text file, numbered 1 to 70. At question 35, about 60 minutes should have passed. Flag any question you are unsure of and come back to it at the end. Only when the clock stops, open [answers.md](answers.md) and score yourself by domain. Never paste these questions into an AI chat, now or later: record only question numbers, domains and book sections.
+**How to sit it.** One sitting, a 120-minute clock and no notes, with every AI app closed, on [its own page](https://panaversity.github.io/learn-self-improving-workers/practice/mock-a.html), which keeps the time and shows no answer before the end, or on paper; or in the [practice-questions skill](../../docs/practice-questions.md)'s timed mode, which shows one question at a time and gives no verdict and no help until you finish (step 28, instruction 4). Each question says how many answers to choose. On paper, write your answers on paper or in a plain text file, numbered 1 to 70. At question 35, about 60 minutes should have passed. Flag any question you are unsure of and come back to it at the end. Only when the clock stops, open [answers.md](answers.md) and score yourself by domain. Never paste these questions into an AI chat, now or later: record only question numbers, domains and book sections.
 
 Sit Mock A first. Keep [Mock B](../mock-b/questions.md) unseen until at least three days later.
 
@@ -270,7 +270,7 @@ What should the developer try first on the suite's cases? *Choose one.*
 
 #### Case 4: Tyres in 22 shops
 
-> Thutlwa Tyres has 22 shops in Botswana. At the counter, staff type the customer's car, and an AI worker suggests a tyre and its price. The answer depends only on the car's model and the price file of the day, and it is the same in every shop.
+> Thutlwa Tyres has 22 shops in Botswana. At the counter, staff type the customer's car, and an AI worker suggests a tyre and looks up its price. The answer depends only on the car's model and the price file of the day, and it is the same in every shop.
 >
 > The supplier sends the price file at 6:20 each morning. A job then writes a new text for each of 900 tyres, with one model call for each.
 >
@@ -617,6 +617,7 @@ What should the developer change? *Choose one.*
 status        429
 type          rate_limit_error
 error_code    enforced_spend_limit_reached
+message       monthly limit of your usage tier
 retry-after   (none)
 ```
 

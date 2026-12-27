@@ -137,23 +137,23 @@ Add a weekly report per company in the portal and as an email draft (not sent): 
 **1.** A gym's system shows that a member's subscription ended on 25 January. The January bills go out on 1 February. What should happen with this request? *Choose one.*
 
 - **A.** It goes on this bill, since the gym's system confirms it
-- **B.** It goes on this bill at nine tenths of the price
-- **C.** It stays off this bill, and can go on a later one
+- **B.** It stays off this bill, and can go on a later one
+- **C.** It goes on this bill at nine tenths of the price
 - **D.** It goes on this bill, with a credit if the member returns
 
 **2.** The magazine asks for an offer. Which price can it sign, and which also covers Tammiku's costs over the contract? *Choose one.*
 
-- **A.** 300 euros a month, and 0.80 for each finished request
-- **B.** 1.30 euros for each email, finished or not
+- **A.** 1.60 euros for each finished request, all year
+- **B.** 300 euros a month, and 0.80 for each finished request
 - **C.** 0.90 euros for each finished request, all year
-- **D.** 1.60 euros for each finished request, all year
+- **D.** 1.30 euros for each email, finished or not
 
 **3.** Last month a chain of gyms sent 1,000 requests. The worker finished 600. The other 400 had paper contracts, and all went to the staff. Which change saves the most on this client's model calls? *Choose one.*
 
-- **A.** Hand over paper contracts as soon as they are seen
-- **B.** Give up after two tries on paper contracts, not three
-- **C.** Cache the rules, which halves the cost of finished requests
-- **D.** Send all requests as a batch, at half the price
+- **A.** Send all requests as a batch, at half the price
+- **B.** Hand over paper contracts as soon as they are seen
+- **C.** Give up after two tries on paper contracts, not three
+- **D.** Cache the rules, which halves the cost of finished requests
 
 #### Case 2: Papers for the ministry
 
@@ -169,24 +169,24 @@ Add a weekly report per company in the portal and as an email draft (not sent): 
 
 **4.** A file is refused because the amount in the bank letter is too small. The firm is angry and disputes the charge. What should the desk do? *Choose one.*
 
-- **A.** Keep the charge, and prepare the firm's next file for free
-- **B.** Pay the money back, and record the reason for the refusal
-- **C.** Pay half of it back, because both sides worked for nothing
-- **D.** Keep the charge, and show the firm the ministry's reason
+- **A.** Pay half of it back, because both sides worked for nothing
+- **B.** Keep the charge, and show the firm the ministry's reason
+- **C.** Pay the money back, and record the reason for the refusal
+- **D.** Keep the charge, and prepare the firm's next file for free
 
 **5.** A firm that needs four files a month wants a new price, and suggests four ways to pay. Which one should the desk accept? *Choose one.*
 
-- **A.** A lower price of 5,000 pounds for each signed file
-- **B.** 2,500 pounds for each file, and 1 percent of each tender won
-- **C.** No price for a file, and 3 percent of each tender won
+- **A.** 2,500 pounds for each file, and 1 percent of each tender won
+- **B.** No price for a file, and 3 percent of each tender won
+- **C.** A lower price of 5,000 pounds for each signed file
 - **D.** 12,000 pounds each month, for up to four signed files
 
 **6.** The last 20 files were all accepted. The desk now wants to spend less of the engineer's time. Which change fits this work? *Choose one.*
 
-- **A.** The engineer reads one file in five, picked at random each week
+- **A.** The engineer reads each file, with the proof for each paper listed
 - **B.** The engineer reads a second model's report on each file
 - **C.** The engineer reads only the files that the worker is unsure about
-- **D.** The engineer reads each file, with the proof for each paper listed
+- **D.** The engineer reads one file in five, picked at random each week
 
 #### Single questions
 
@@ -230,17 +230,17 @@ Add a weekly report per company in the portal and as an email draft (not sent): 
 <details>
 <summary>Open the answers only after you have answered them all</summary>
 
-**1. C.** On 1 February only seven days have passed, so the request is not finished yet (constraint 1), and clients pay for nothing else (constraint 2). (A) is the usual moment to bill, when the other system's confirmation is the agreed result. Here the agreed result comes 14 days later. (B) gets the total nearly right over many requests, but no single charge then matches a finished request. (D) asks the gym to pay before the result exists, and makes a credit out of about every tenth request. *PCDV-F only (From Skills to Income, not on CCDV-F). Read:* [Sell the work, not the software: "The outcome contract"](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/#the-outcome-contract)
+**1. B.** On 1 February only seven days have passed, so the request is not finished yet (constraint 1), and clients pay for nothing else (constraint 2). (A) is the usual moment to bill, when the other system's confirmation is the agreed result. Here the agreed result comes 14 days later. (C) gets the total nearly right over many requests, but no single charge then matches a finished request. (D) asks the gym to pay before the result exists, and makes a credit out of about every tenth request. *PCDV-F only (From Skills to Income, not on CCDV-F). Read:* [Sell the work, not the software: "The outcome contract"](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/#the-outcome-contract)
 
-**2. D.** About 4,800 emails are finished in a year, so 1.60 brings in 7,680 euros. The costs are at most 6,960: 3,600 fixed, 1,920 for the finished emails, and 1,440 if all the other 1,200 cost 1.20. July loses money, and the year does not. (A) is the safest price for the seller in general, because the fixed part covers a quiet month. But these clients pay no fixed amount (constraint 2). (B) charges for emails that the magazine's own staff had to settle, and clients don't pay for those. (C) suits a client with thousands of emails every month. Here it brings in 4,320 euros a year, and the costs are more than 5,500. *PCDV-F only (From Skills to Income, not on CCDV-F). Read:* [The numbers and the risks](https://agentfactory.panaversity.org/from-skills-to-income/the-numbers-and-the-risks/)
+**2. A.** About 4,800 emails are finished in a year, so 1.60 brings in 7,680 euros. The costs are at most 6,960: 3,600 fixed, 1,920 for the finished emails, and 1,440 if all the other 1,200 cost 1.20. July loses money, and the year does not. (B) is the safest price for the seller in general, because the fixed part covers a quiet month. But these clients pay no fixed amount (constraint 2). (C) suits a client with thousands of emails every month. Here it brings in 4,320 euros a year, and the costs are more than 5,500. (D) charges for emails that the magazine's own staff had to settle, and clients don't pay for those. *PCDV-F only (From Skills to Income, not on CCDV-F). Read:* [The numbers and the risks](https://agentfactory.panaversity.org/from-skills-to-income/the-numbers-and-the-risks/)
 
-**3. A.** The 400 paper contracts cost 480 euros, twice as much as the 600 finished requests, which cost 240. To hand them over at once costs 400 x 0.05 = 20, so it saves 460. (B) saves about a third of 480 euros, which is 160. The two tries that remain still can't succeed. (C) saves half of 240 euros, which is 120. It leaves the larger cost as it is. (D) saves half of all 720 euros, which is 360. It is the better choice when no single kind of request stands out. *Domain 5, Cost Diagnosis and Optimization. Read:* [29.6 Reading a usage report](https://agentfactory.panaversity.org/building-ai-workers/model-selection-and-cost/reading-a-usage-report/)
+**3. B.** The 400 paper contracts cost 480 euros, twice as much as the 600 finished requests, which cost 240. To hand them over at once costs 400 x 0.05 = 20, so it saves 460. (A) saves half of all 720 euros, which is 360. It is the better choice when no single kind of request stands out. (C) saves about a third of 480 euros, which is 160. The two tries that remain still can't succeed. (D) saves half of 240 euros, which is 120. It leaves the larger cost as it is. *Domain 5, Cost Diagnosis and Optimization. Read:* [29.6 Reading a usage report](https://agentfactory.panaversity.org/building-ai-workers/model-selection-and-cost/reading-a-usage-report/)
 
-**4. D.** The ministry's own letter shows whose fault it is, and the firm answers for the bank letter (constraint 2). The evidence decides the dispute, not the loss. (A) pays for a fault that is not the desk's, with 3,500 pounds of work that no income covers. (B) is right for any fault that the desk answers for, such as a missing certificate. (C) is a friendly answer, but it follows neither the evidence nor the agreement. The next dispute would then start at one half. *PCDV-F only (From Skills to Income, not on CCDV-F). Read:* [Sell the work, not the software: "The outcome contract"](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/#the-outcome-contract)
+**4. B.** The ministry's own letter shows whose fault it is, and the firm answers for the bank letter (constraint 2). The evidence decides the dispute, not the loss. (A) is a friendly answer, but it follows neither the evidence nor the agreement. The next dispute would then start at one half. (C) is right for any fault that the desk answers for, such as a missing certificate. (D) pays for a fault that is not the desk's, with 3,500 pounds of work that no income covers. *PCDV-F only (From Skills to Income, not on CCDV-F). Read:* [Sell the work, not the software: "The outcome contract"](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/#the-outcome-contract)
 
-**5. A.** Four files cost 14,000 pounds and bring in 20,000 in the same month (constraint 3). The desk is also paid for what it controls, which is a correct file. (B) brings in 10,000 pounds in a month that costs 14,000. The rest comes much too late. (C) looks best on paper, with about 15,000 pounds for an average file. But the money comes months later, and the win depends on a bid price that the desk doesn't set. (D) loses 2,000 pounds in each month in which the firm uses all four files. *PCDV-F only (From Skills to Income, not on CCDV-F). Read:* [Sell the work, not the software: "Three ways to sell, side by side"](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/#three-ways-to-sell-side-by-side)
+**5. C.** Four files cost 14,000 pounds and bring in 20,000 in the same month (constraint 3). The desk is also paid for what it controls, which is a correct file. (A) brings in 10,000 pounds in a month that costs 14,000. The rest comes much too late. (B) looks best on paper, with about 15,000 pounds for an average file. But the money comes months later, and the win depends on a bid price that the desk doesn't set. (D) loses 2,000 pounds in each month in which the firm uses all four files. *PCDV-F only (From Skills to Income, not on CCDV-F). Read:* [Sell the work, not the software: "Three ways to sell, side by side"](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/#three-ways-to-sell-side-by-side)
 
-**6. D.** One mistake loses the tender for good (constraint 1), and 20 good files don't show that the next one is right. A list of proof makes each reading shorter, and every file is still read. (A) is a fair step after a run of clean results, when a mistake can be put right. Here a mistake in one of the other four files can't be. (B) replaces the reading with another model's opinion, and that model can miss the same wrong paper. (C) misses the files where the worker is sure and wrong. *PCDV-F only (From Skills to Income, not on CCDV-F). Read:* [Controls and gates](https://agentfactory.panaversity.org/automating-repeatable-processes/controls-and-gates/)
+**6. A.** One mistake loses the tender for good (constraint 1), and 20 good files don't show that the next one is right. A list of proof makes each reading shorter, and every file is still read. (B) replaces the reading with another model's opinion, and that model can miss the same wrong paper. (C) misses the files where the worker is sure and wrong. (D) is a fair step after a run of clean results, when a mistake can be put right. Here a mistake in one of the other four files can't be. *PCDV-F only (From Skills to Income, not on CCDV-F). Read:* [Controls and gates](https://agentfactory.panaversity.org/automating-repeatable-processes/controls-and-gates/)
 
 **7. D.** Meter from the record: an outcome counts only when the ledger and the downstream system confirm it, never on the model's say-so. (A) speed is not the problem; the message is not a record of what happened; (B) a translation fix still bills on what the model said; (C) waiting a day still counts the model's claim, not a confirmed result. *PCDV-F only (From Skills to Income, not on CCDV-F). Read:* [Sell the work, not the software: "The outcome contract"](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/#the-outcome-contract)
 

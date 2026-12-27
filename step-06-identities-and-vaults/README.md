@@ -134,28 +134,28 @@ Write a session-matrix test suite: every person against every company and every 
 
 **1.** The portal starts sessions on the platform all day. How should it prove who it is? *Choose one.*
 
-- **A.** With the short-lived token that the deploy job receives
-- **B.** With the lead developer's key, limited to one workspace
+- **A.** With the lead developer's key, limited to one workspace
+- **B.** With a stored service account key that has an end date
 - **C.** With workload identity, so that no key is stored at all
-- **D.** With a stored service account key that has an end date
+- **D.** With the short-lived token that the deploy job receives
 
 **2.** The team plans to make each manager's summary at 2 a.m., with that manager's own token. What should they do? *Choose one.*
 
-- **A.** Keep 2 a.m., with the token saved on the portal's server
-- **B.** Move the start to the manager's next sign-in
-- **C.** Move the start to 5 p.m. on the same day
-- **D.** Keep 2 a.m., and let the platform renew the token
+- **A.** Keep 2 a.m., and let the platform renew the token
+- **B.** Keep 2 a.m., with the token saved on the portal's server
+- **C.** Move the start to the manager's next sign-in
+- **D.** Move the start to 5 p.m. on the same day
 
 **3.** In May, Fabricio will use the portal for his evening work too. Where should his new token go? *Choose one.*
 
-- **A.** In one vault for the evening firm, shared by all of its managers
-- **B.** In Fabricio's present vault, as a second credential beside the first
-- **C.** In Fabricio's present vault, in place of the credential that is there
-- **D.** In a second vault for Fabricio, with its own row in the portal's table
+- **A.** In a second vault for Fabricio, with its own row in the portal's table
+- **B.** In one vault for the evening firm, shared by all of its managers
+- **C.** In Fabricio's present vault, as a second credential beside the first
+- **D.** In Fabricio's present vault, in place of the credential that is there
 
 #### Case 2: Cranes on two shifts
 
-> Dźwigar Bałtyk rents out cranes in Gdynia, Poland. Its dispatchers use a portal with an AI worker that checks dates and prepares bookings. They work in two shifts and finish each other's bookings. The portal saves each booking with its open points after every step, and all dispatchers may read all bookings.
+> Dźwigar Bałtyk rents out cranes in Gdynia, Poland. Its dispatchers use a portal with an AI worker that checks dates and prepares bookings. They work in two shifts and finish each other's bookings. The portal saves each booking with its open points after every step. It shows bookings and runs only to people on the staff list, and all dispatchers may read all bookings.
 >
 > The run itself also holds the notes of the dispatcher's phone calls with the customer. The worker reaches the rental system through a connector, with the dispatcher's own token. At every call, the rental system looks in the staff list to see whether this person still works there.
 >
@@ -176,16 +176,16 @@ Write a session-matrix test suite: every person against every company and every 
 
 **5.** Zenon leaves the company at noon, while a run of Zenon's is still reading bookings. The office takes Zenon off the staff list and archives the vault. What else does the run need, so that access ends in time? *Choose one.*
 
-- **A.** A shorter life for all tokens, starting from the next sign-in
-- **B.** An interrupt at once, as its token may still be valid
+- **A.** An interrupt at once, as its token may still be valid
+- **B.** Nothing more, as its next call will be refused anyway
 - **C.** A new platform key, as the old one started the run
-- **D.** Nothing more, as its next call will be refused anyway
+- **D.** A shorter life for all tokens, starting from the next sign-in
 
 **6.** Whose access should the worker use when it answers at the yard gate? *Choose one.*
 
-- **A.** An account for the tablet, which reads only the departures
-- **B.** The driver's own account, after a sign-in on the tablet
-- **C.** The portal's own platform key, which every run already has
+- **A.** The driver's own account, after a sign-in on the tablet
+- **B.** The portal's own platform key, which every run already has
+- **C.** An account for the tablet, which reads only the departures
 - **D.** The account of the dispatcher who is on shift at that time
 
 #### Single questions
@@ -237,17 +237,17 @@ Write a session-matrix test suite: every person against every company and every 
 <details>
 <summary>Open the answers only after you have answered them all</summary>
 
-**1. D.** Workload identity needs a system that gives the program a signed token, and the rented server has none. The next safest choice is a key for the product itself, which stops working on a set date. (A) names the deploy job, not the portal, and it ends soon after the job. The portal works all day. (B) ties the product to one person. When they leave, or their key is removed, the portal stops. (C) is the best choice where the program can get a signed token, as the CI job can. The rented server gives the portal nothing to exchange. *Domain 7, API Key and Credential Handling. Read:* [23.13 What keeps a leaked key from working forever?](https://agentfactory.panaversity.org/building-ai-workers/hosted-agents/keys-that-expire-and-no-keys-at-all/)
+**1. B.** Workload identity needs a system that gives the program a signed token, and the rented server has none. The next safest choice is a key for the product itself, which stops working on a set date. (A) ties the product to one person. When they leave, or their key is removed, the portal stops. (C) is the best choice where the program can get a signed token, as the CI job can. The rented server gives the portal nothing to exchange. (D) names the deploy job, not the portal, and it ends soon after the job. The portal works all day. *Domain 7, API Key and Credential Handling. Read:* [23.13 What keeps a leaked key from working forever?](https://agentfactory.panaversity.org/building-ai-workers/hosted-agents/keys-that-expire-and-no-keys-at-all/)
 
-**2. C.** A token from 8 a.m. ends at 6 p.m., and nothing can renew it. At 5 p.m. the token still works, and the day's repairs are all entered. (A) changes the place of the token, not its end. It also puts a person's token outside the vault. (B) has a fresh token, but the managers sign in at 8 a.m. and read the summary at 7 (constraint 2). (D) is how night runs usually work, but it needs a refresh token. This sign-in server gives none. *Domain 7, API Key and Credential Handling. Read:* [23.14 What happens when a person's access ends?](https://agentfactory.panaversity.org/building-ai-workers/hosted-agents/when-a-refresh-is-refused/)
+**2. D.** A token from 8 a.m. ends at 6 p.m., and nothing can renew it. At 5 p.m. the token still works, and the day's repairs are all entered. (A) is how night runs usually work, but it needs a refresh token. This sign-in server gives none. (B) changes the place of the token, not its end. It also puts a person's token outside the vault. (C) has a fresh token, but the managers sign in at 8 a.m. and read the summary at 7 (constraint 2). *Domain 7, API Key and Credential Handling. Read:* [23.14 What happens when a person's access ends?](https://agentfactory.panaversity.org/building-ai-workers/hosted-agents/when-a-refresh-is-refused/)
 
-**3. D.** Each token carries one company, and Fabricio has two. With a vault for each person and company, the server can choose the right one from the sign-in. (A) gives each manager the rights of the person whose token is stored, and constraint 1 forbids that. (B) fits a second system of the same company, at another address. Here both tokens are for one address, and a vault holds one active credential for each. (C) is right when the same person signs in again for the same company. Here it would end Fabricio's access for the day job. *Domain 2, Application Boundary and Surface Behavior. Read:* [23.10 Where is each person's token kept?](https://agentfactory.panaversity.org/building-ai-workers/hosted-agents/a-vault-per-person-and-company/)
+**3. A.** Each token carries one company, and Fabricio has two. With a vault for each person and company, the server can choose the right one from the sign-in. (B) gives each manager the rights of the person whose token is stored, and constraint 1 forbids that. (C) fits a second system of the same company, at another address. Here both tokens are for one address, and a vault holds one active credential for each. (D) is right when the same person signs in again for the same company. Here it would end Fabricio's access for the day job. *Domain 2, Application Boundary and Surface Behavior. Read:* [23.10 Where is each person's token kept?](https://agentfactory.panaversity.org/building-ai-workers/hosted-agents/a-vault-per-person-and-company/)
 
 **4. A.** Zenon may read every booking, but not Ola's phone notes, which are in the run (constraint 1). The saved booking has all that the next shift needs. (B) is the right answer for the run. If the booking is hidden too, the next shift can't finish work that it may see. (C) is a careful form of sharing, and it stops Zenon from acting for Ola. But the notes can still be read. (D) shows Ola's phone notes, and Zenon's decisions would then run under Ola's name. *Domain 7, Deterministic Guardrails and Least Privilege. Read:* [23.12 Who may watch a run in the browser?](https://agentfactory.panaversity.org/building-ai-workers/hosted-agents/the-portals-own-pages/)
 
-**5. D.** The rental system checks the staff list at every call, so the next call fails, however long the token is valid. That is well inside the ten minutes (constraint 2). (A) is a good habit where tokens are the only check. It changes nothing for a token that already exists. (B) is needed when the connector trusts the token alone, because a signed token works until it ends. Here each call is checked against the staff list. (C) stops the whole portal's old key, but the run reads bookings with Zenon's token, not with that key. *Domain 7, API Key and Credential Handling. Read:* [23.14 What happens when a person's access ends?](https://agentfactory.panaversity.org/building-ai-workers/hosted-agents/when-a-refresh-is-refused/)
+**5. B.** The rental system checks the staff list at every call, so the next call fails, however long the token is valid. That is well inside the ten minutes (constraint 2). (A) is needed when the connector trusts the token alone, because a signed token works until it ends. Here each call is checked against the staff list. (C) stops the whole portal's old key, but the run reads bookings with Zenon's token, not with that key. (D) is a good habit where tokens are the only check. It changes nothing for a token that already exists. *Domain 7, API Key and Credential Handling. Read:* [23.14 What happens when a person's access ends?](https://agentfactory.panaversity.org/building-ai-workers/hosted-agents/when-a-refresh-is-refused/)
 
-**6. A.** The drivers have gone again before an account could be ready (constraint 3). An account that can read only the departures is enough for their question, and it can't show customer data. (B) is the usual rule: each person has their own identity. Here most drivers would never have an account in time. (C) starts sessions on the platform. It isn't a sign-in for the rental system, so the connector refuses the call. (D) lets anyone at the gate ask with a dispatcher's rights, and the logs would name the wrong person. *Domain 7, Deterministic Guardrails and Least Privilege. Read:* [23.9 Who is the worker acting as?](https://agentfactory.panaversity.org/building-ai-workers/hosted-agents/three-identities-never-one/)
+**6. C.** The drivers have gone again before an account could be ready (constraint 3). An account that can read only the departures is enough for their question, and it can't show customer data. (A) is the usual rule: each person has their own identity. Here most drivers would never have an account in time. (B) starts sessions on the platform. It isn't a sign-in for the rental system, so the connector refuses the call. (D) lets anyone at the gate ask with a dispatcher's rights, and the logs would name the wrong person. *Domain 7, Deterministic Guardrails and Least Privilege. Read:* [23.9 Who is the worker acting as?](https://agentfactory.panaversity.org/building-ai-workers/hosted-agents/three-identities-never-one/)
 
 **7. D.** One session, one person, one company: the server chooses the vault from the sign-in, never from what the client asks for. (A) finds the misuse after the session ran on someone else's credentials; (B) the client still decides which vault is used, so a copied id still works; (C) a colleague in the same company still passes, so one person can use another's vault. *Domain 2, Application Boundary and Surface Behavior. Read:* [23.11 What keeps one person's run away from another's?](https://agentfactory.panaversity.org/building-ai-workers/hosted-agents/one-session-one-person-one-company/)
 

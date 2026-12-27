@@ -37,7 +37,7 @@ A sample exam measures one thing a revision plan can't: whether you can answer 7
 - `missed-a.md` and `missed-b.md`: for each mock, the numbers of the items you missed, their domains and the book sections the answers name, never the questions
 - `booking.md`: the readiness gate, your result against it, and your booking decision
 
-The mocks live in this folder: [Mock A](mock-a/questions.md) with its [answers](mock-a/answers.md), and [Mock B](mock-b/questions.md) with its [answers](mock-b/answers.md). Don't open either until the day you sit it. Both are Version 2 (27 December 2026), with about half of the questions on shared cases, so don't compare a score with one from the first version.
+The mocks live in this folder: [Mock A](mock-a/questions.md) with its [answers](mock-a/answers.md), and [Mock B](mock-b/questions.md) with its [answers](mock-b/answers.md). Don't open either until the day you sit it. Both are Version 2 (27 December 2026), with about half of the questions on shared cases, so don't compare a score with one from the first version. If you sat the first version, about half of the questions are the same, so sit Version 2 at least a week later, and use only its score for the gate below.
 
 ## Key concepts
 
