@@ -33,7 +33,7 @@ This bootcamp is the hands-on companion to the book [The AI Agent Factory, Secon
 3. **Open the folder** in Claude Code (the **Code** tab of Claude Desktop, or a thread in your Claude project) or in OpenCode. Open the whole `learn-self-improving-workers` folder, not one step's folder.
 4. **Say `hi`.** That's all. The app needs one message from you to wake the agent, and any words will do. **The agent then starts Step 00 by itself.** You don't have to choose anything or know what to ask.
 
-Next time, open a new session and say `hi` again. The agent finds the step you are on and carries on from there. To go to a step of your choice, type `Teach me step 05`.
+Next time, open a new session and say `hi` again. The agent finds the step you are on and carries on from there. You can stop at any time, even in the middle of a step: the agent keeps your place in a small file, `LESSON-PROGRESS.md`. Commit it with your work, and your place comes with you to another computer. To go to a step of your choice, type `Teach me step 05`.
 
 | ❌ Not like this | ✅ Like this |
 | --- | --- |
