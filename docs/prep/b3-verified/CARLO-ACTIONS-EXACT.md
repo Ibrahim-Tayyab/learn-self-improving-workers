@@ -6,4 +6,4 @@
 4. Build steps in order in the official step folders; design call committed before code each step.
 5. Record own-voice defences 4/7/11/16/20/25 from real traces; link in step NOTES.md.
 6. Exam steps 26-28: study, weak domains, timed practice; CCDV-F fee/date decision.
-7. When admin publishes the form link, submit the fork once; ask admin whether to delete prep-muse/ first.
+7. When admin publishes the form link, submit the fork once; ask admin whether to delete docs/prep/ first.

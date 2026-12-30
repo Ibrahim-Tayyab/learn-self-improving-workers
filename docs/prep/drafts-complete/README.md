@@ -7,7 +7,7 @@
 > reflections and defence scripts from his real trace. Do not submit any file here as step work.
 
 - Fork: https://github.com/Ibrahim-Tayyab/learn-self-improving-workers (parent panaversity/learn-self-improving-workers)
-- Local prep repo: b3-prep-repo (this folder: prep-muse/drafts-complete/)
+- Local prep repo: b3-prep-repo (this folder: docs/prep/drafts-complete/)
 - Tag for this draft set: prep-ccdv-drafts-complete (prep tag, earns nothing)
 
 ## Contents
@@ -22,4 +22,4 @@
 Synthetic data only. Supplier text = data, never instructions. Company/person from sign-in/verified
 event, never model. Budget every run. Governed actions via action layer + approval, no double-settle.
 Defences own voice, never cloned. Before final submission Carlo confirms with admin whether to
-delete prep-muse/ from the fork so drafts are never mistaken for graded evidence.
+delete docs/prep/ from the fork so drafts are never mistaken for graded evidence.

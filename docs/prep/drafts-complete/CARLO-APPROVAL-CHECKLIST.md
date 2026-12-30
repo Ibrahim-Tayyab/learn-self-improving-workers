@@ -9,4 +9,4 @@
 4. [ ] Key numbers Carlo sets: match threshold (01), limits (02), release target (08), reason codes (09), sampling (21), SLs (22), price (23), pilot criteria (24), capstone job (25)
 5. [ ] Defences 4/7/11/16/20/25: edit scripts to real trace, record own voice, link opens without sign-in
 6. [ ] Exam 26-28: CCDV-F fee/date decision ____, relation to Jan 3, 2027 PCAO-F ____, readiness gate ____ (no scores in drafts)
-7. [ ] Submission: admin form link/deadline when published ____; confirm with admin whether prep-muse/ stays or is deleted before submission
+7. [ ] Submission: admin form link/deadline when published ____; confirm with admin whether docs/prep/ stays or is deleted before submission

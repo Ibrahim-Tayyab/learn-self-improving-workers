@@ -1,4 +1,4 @@
-# prep-muse/ — B3 CCDV Self-Improving Workers core prep (Dec 30, 2026)
+# docs/prep/ — B3 CCDV Self-Improving Workers core prep (Dec 30, 2026)
 
 ![B3 overview](assets/b3-overview.png)
 
@@ -15,7 +15,7 @@
 This folder is the ONLY prep material pushed to Carlo's fork, clearly labelled.
 It is not in any step folder, contains no NOTES.md/run.md/trace/eval-report, and must
 not be presented to a grader as step work. Before final submission, Carlo should
-confirm with admin whether to delete prep-muse/ from the fork so nothing is mistaken
+confirm with admin whether to delete docs/prep/ from the fork so nothing is mistaken
 for graded evidence (history would still show it; deleting is not hiding — it is labelled prep).
 
 ## Sanity check vs official upstream (read 2026-12-30)
