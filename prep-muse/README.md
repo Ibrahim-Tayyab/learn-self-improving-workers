@@ -1,5 +1,13 @@
 # prep-muse/ — B3 CCDV Self-Improving Workers core prep (Dec 30, 2026)
 
+![B3 overview](assets/b3-overview.png)
+
+![The improvement loop](assets/b3-loop.png)
+
+![Synthetic prototype](assets/b3-prototype.png)
+
+![Repository structure](assets/b3-structure.png)
+
 > **PREP ONLY — prepared by Muse 2026-12-30 for Carlo. NOT graded work, NOT evidence.
 > No run, trace, score, eval, screenshot, defence or interview is claimed. Synthetic / blank where stated.
 > Carlo must decide, build, run and write the real step work himself in the step folders, design call committed before code.
@@ -45,6 +53,13 @@ for graded evidence (history would still show it; deleting is not hiding — it 
 - CARLO-INPUTS.md — Anthropic spend/accounts/choices only Carlo can give
 - EXAM-26-28-PLAN.md — exam prep plan, no scores/mocks claimed
 
+- drafts-complete/ — design calls, reflections, defence scripts, exam drafts (approve/edit)
+- defence-placeholder/ — generic-TTS PLACEHOLDER-NOT-CARLO-VOICE audio/video/transcripts, steps 4/7/11/16/20/25
+- prototype/ — synthetic guardrail prototype + 9 unit tests (not evidence)
+- assets/ — README images above
+- b3-verified/ — Dec 30 gap-fix audit, prototype verification, manifest, Carlo actions
+
 ## Status
-Prep core: complete as drafts. Graded work: 0%. Real runs/evals/defences: 0 — none claimed.
+Prep: drafts complete + defence placeholder media + README images + synthetic prototype/tests
+(tag prep-b3-verified-dec30). Graded work: 0%. Real runs/evals/own-voice defences: 0 — none claimed.
 Next: Carlo inputs (CARLO-INPUTS.md), then step 00, then step 01 design call alone before code.
