@@ -12,3 +12,7 @@ Drafts, checklists, prototype code, visuals and defence scripts for Carlo's revi
 - `RUN-LOG-DEC31.md` — real re-run commands/outputs for the prep prototype (synthetic, not graded evidence).
 - `NOTES-DRAFT.md` — draft notes from that run, for Carlo review.
 - `reflection-drafts/PROTOTYPE-RUN-REFLECTION-DRAFT.md` — draft reflection grounded in the run log, with [CARLO: ...] prompts.
+
+## Defence scripts and placeholders
+- Defence script drafts (first-person, DRAFT SCRIPT FOR CARLO TO RECORD): `drafts-complete/defence-scripts/step-04/07/11/16/20/25.md`.
+- Placeholder index with own-voice final slots: `defence-placeholder/INDEX.md`.
