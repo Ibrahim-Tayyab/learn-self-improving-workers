@@ -7,3 +7,8 @@ Drafts, checklists, prototype code, visuals and defence scripts for Carlo's revi
 - Defence audio/video files with `PLACEHOLDER` in the filename are rehearsal placeholders, not final own-voice submissions.
 - Prototype code and tests live under `docs/prep/prototype/` where present; README visuals under `docs/prep/assets/` where present.
 - Previous layout is preserved on branch `prep-archive-dec30`.
+
+## Added 2026-12-31 (prep verification)
+- `RUN-LOG-DEC31.md` — real re-run commands/outputs for the prep prototype (synthetic, not graded evidence).
+- `NOTES-DRAFT.md` — draft notes from that run, for Carlo review.
+- `reflection-drafts/PROTOTYPE-RUN-REFLECTION-DRAFT.md` — draft reflection grounded in the run log, with [CARLO: ...] prompts.
