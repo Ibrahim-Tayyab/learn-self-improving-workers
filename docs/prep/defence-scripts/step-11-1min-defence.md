@@ -1,11 +1,11 @@
-> **DRAFT SCRIPT FOR CARLO TO RECORD** — Step 11, 1min-defence, ~130-150 words. First-person speaking draft; fill every [CARLO: ...] from your real work, edit into your own words, then record in your own voice. No score, interview, or result is claimed here.
+> **DRAFT SCRIPT (Muse-assisted)** — Step 11, 1min-defence, ~115-165 words; fill every [CARLO: ...] from real work and record in your own voice. No score, interview or result is claimed.
 
 # Step 11 — workflows, agents and subagents, and the shape of the job (1min-defence)
 
-[0:00] Assalamualaikum, I am Mohammed Ibrahim Memon. This is my Step 11 defence for B3 Self-Improving Workers: workflows, agents and subagents, and the shape of the job. I am working on a governed worker with approval gates, isolation, and a done-check the model cannot fake. [CARLO: name the deliverable on screen.]
+[0:00] Assalamualaikum, Mohammed Ibrahim Memon, Step 11. Not every job wants an agent. Some jobs want a fixed path, and this step is about telling the difference before building either. [CARLO: name the deliverable on screen.]
 
-[0:20] Here is how I did it. I wrote the brief and the limits first, then I let the worker draft inside that envelope. I checked every number and claim against its source, because fluent is not the same as correct. [CARLO: show your check and result.]
+[0:20] The payment run is a workflow: same steps, same order, no improvisation. The agent earns its place on the exceptions, where judgement is actually needed, and subagents only split work that is genuinely separable. [CARLO: show your check and result.] Subagents follow the same discipline: a bounded piece, a checkable result, and no authority to approve the whole job just because their slice came back clean.
 
-[0:40] One failure I caught was this. [CARLO: your real example and fix.] I fixed the instruction and reran the check, so the fix is proven. The worker never approves its own work; a person signs.
+[0:40] Where I got the shape wrong, the symptoms were wasted turns or a step nobody could audit. [CARLO: your real example and fix.] Moving that piece to the right side of the line fixed more than any prompt tweak.
 
-[0:55] If the data changed tomorrow, I would recheck sources, totals, and exceptions before trusting anything. Thank you.
+[0:55] Fixed where it must be fixed, flexible only where flexibility pays. Thank you.

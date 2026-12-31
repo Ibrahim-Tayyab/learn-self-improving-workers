@@ -1,11 +1,9 @@
-# CARLO-INPUTS — decisions/approvals only Carlo can give (B3 prep, NOT graded)
+# CARLO-INPUTS — decisions/approvals only Mohammed Ibrahim Memon can give (B3 prep, NOT graded)
 
-> **PREP ONLY — prepared by Muse 2026-12-30 for Carlo. NOT graded work, NOT evidence.
-> No run, trace, score, eval, screenshot, defence or interview is claimed. Synthetic / blank where stated.
-> Carlo must decide, build, run and write the real step work himself in the step folders, design call committed before code.
+> **DRAFT — prepared with Muse; prep only, not graded work or evidence (status in `docs/prep/README.md`).**
 
 Nothing below is approved yet. Muse must not spend, create paid resources, or
-record defences until Carlo answers.
+record defences until Mohammed Ibrahim Memon answers.
 
 ## Money / accounts (blocking step 1 on Claude route)
 - [ ] Anthropic Console: create bootcamp workspace yourself? Monthly spend limit $____ ?
@@ -20,11 +18,11 @@ record defences until Carlo answers.
 ## Identity / submission
 - [ ] Route: Semester / Fast track / On my own (NOTES.md every step)
 - [ ] Student ID / where you study for form (when form link published): ____
-- [ ] Secret scanning + push protection ON for fork (Settings > Advanced Security) — Carlo clicks
+- [ ] Secret scanning + push protection ON for fork (Settings > Advanced Security) — Mohammed Ibrahim Memon clicks
 - [ ] Claude project setup: local fork clone + instruction never commit/push; skills
       work-checker + practice-questions uploaded (step 00)
 
-## Design / capstone choices (Carlo decides, Muse challenges only)
+## Design / capstone choices (Mohammed Ibrahim Memon decides, Muse challenges only)
 - [ ] Each step design call 01-28 (see per-step DESIGN-CALL.md) — chosen before code
 - [ ] Step 03 ARCHITECTURE.md in own words (draft in ARCHITECTURE-DRAFT.md to react to, not copy)
 - [ ] Step 20 JOB.md, step 18 promotion-rules.md, step 25 capstone job/client

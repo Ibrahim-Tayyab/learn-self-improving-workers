@@ -8,8 +8,8 @@
    `b3-prototype.png`, `b3-structure.png` and linked them at the top of docs/prep/README.md.
 3. No runnable prototype -> added synthetic `prototype/worker.py` + 9 passing unit tests.
 4. No verification pack -> this `b3-verified/` folder (README, gaps, prototype
-   verification, manifest, Carlo actions).
+   verification, manifest, Mohammed Ibrahim Memon actions).
 
-Still Carlo/admin-only (not faked): real step builds/runs/traces/evals, own-voice
+Still Mohammed Ibrahim Memon/admin-only (not faked): real step builds/runs/traces/evals, own-voice
 defences, Anthropic/Cloudflare/Neon/Stripe-test accounts + spend limits, design-call
 approvals in his words, exam sitting, submission form link (not yet public upstream).

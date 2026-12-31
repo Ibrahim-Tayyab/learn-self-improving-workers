@@ -1,4 +1,4 @@
-# Carlo actions — exact, in order (B3)
+# Mohammed Ibrahim Memon actions — exact, in order (B3)
 
 1. Approve/edit/reject each design-call draft in `drafts-complete/design-calls/` in your own words.
 2. Anthropic Console bootcamp workspace + monthly spend limit + per-run cap (or zero-cost route decision).

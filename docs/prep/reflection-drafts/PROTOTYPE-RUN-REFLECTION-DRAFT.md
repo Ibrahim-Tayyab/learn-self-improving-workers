@@ -2,7 +2,7 @@
 
 > **DRAFT FOR CARLO REVIEW — not final, not graded evidence.**
 > Written by Muse from the actual prep-prototype run logged in
-> `../RUN-LOG-DEC31.md` (2026-12-31 (Asia/Karachi, early morning PKT)). Carlo: rewrite in your own words after you
+> `../RUN-LOG-DEC31.md` (2026-12-31 (Asia/Karachi, early morning PKT)). Mohammed Ibrahim Memon: rewrite in your own words after you
 > run/reproduce this yourself, fill every `[CARLO: ...]`, and only then use
 > any of it in a step folder. Nothing here claims a personal experience,
 > score, interview or completed step.

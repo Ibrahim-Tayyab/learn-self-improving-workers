@@ -1,13 +1,13 @@
-> **DRAFT SCRIPT FOR CARLO TO RECORD** — Step 04, 2min-walkthrough, ~260-300 words. First-person speaking draft; fill every [CARLO: ...] from your real work, edit into your own words, then record in your own voice. No score, interview, or result is claimed here.
+> **DRAFT SCRIPT (Muse-assisted)** — Step 04, 2min-walkthrough, ~210-265 words; fill every [CARLO: ...] from real work and record in your own voice. No score, interview or result is claimed.
 
 # Step 04 — the Agent SDK step and what counts as done (2min-walkthrough)
 
-[0:00] Assalamualaikum, I am Mohammed Ibrahim Memon. This is my Step 04 defence for B3 Self-Improving Workers, and my topic is the Agent SDK step and what counts as done. [CARLO: name the exact deliverable files you are showing on screen.]
+[0:00] Assalamualaikum, I am Mohammed Ibrahim Memon. Step 04 rebuilt my worker on the Agent SDK, and I will spend these two minutes on one thing: what counts as done. [CARLO: name the exact deliverable files you are showing on screen.]
 
-[0:20] First, the job itself. I am working on a governed worker with approval gates, isolation, and a done-check the model cannot fake. I wrote the brief first, so the outcome, inputs, and limits were my decision, not improvised by the model. [CARLO: state your real brief in one sentence.] The worker drafts; a person approves before anything leaves the system.
+[0:20] Before touching the SDK I wrote the brief down, because the tooling change was not allowed to quietly change the job. [CARLO: state your real brief in one sentence.] The worker may draft and look things up inside that envelope. It may not approve its own output, and it may not declare victory on its own say-so.
 
-[0:50] Now I will show you the work. Here is the deliverable, and here is the source it came from, side by side. [CARLO: walk the main screen or file slowly.] Every number traces back to a source, a rule, or a test. I rechecked the totals myself, because confident is not the same as correct. [CARLO: show your real check and its real result.]
+[0:50] On screen now is the run itself, next to the source material it worked from. [CARLO: walk the main screen or file slowly.] Watch the approval point: the run pauses and waits for a person, then resumes with that decision recorded. After that, the done-check runs in code, not in the model's opinion of itself. [CARLO: show your real check and its real result.] Notice also what the SDK did not change. The brief, the approval gate and the done-check all survived the move, because they were my design, not the framework's defaults. If a tool call is refused, that refusal is recorded with its reason, so the trace explains the run afterwards instead of leaving me to guess why it stopped where it did.
 
-[1:20] One thing that went wrong, or could easily have gone wrong, was this. [CARLO: give your real example.] I caught it against the source and my written rule, fixed the instruction, not just the answer, and reran the check. [CARLO: show the rerun evidence.]
+[1:20] Here is where it went wrong, or nearly did. [CARLO: give your real example.] I traced it back to the instruction or permission that let it happen, changed that, and ran the same case again rather than a friendlier one. [CARLO: show the rerun evidence.]
 
-[1:45] My decision: keep the worker in a clear envelope with approval gates, measured on checked results, not fluency. If the data changed tomorrow, I would recheck the sources, the totals, and the exceptions before trusting a single line. [CARLO: state what you would change next.] That is the standard I will keep for every step that follows from here. Thank you.
+[1:45] My decision was to keep the envelope tight even where loosening it would have looked faster. [CARLO: state what you would change next.] If the inputs change tomorrow, the checks get rerun before anyone trusts the output. That is the standard I am carrying into the hosted steps. Thank you.

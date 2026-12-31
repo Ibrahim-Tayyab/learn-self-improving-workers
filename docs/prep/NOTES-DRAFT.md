@@ -12,6 +12,6 @@
   verified against any real handbook, customer, device or account.
 - [CARLO: your own notes after reproducing — what you changed, broke or
   questioned, with dates.]
-- Next real step: Carlo does the official step work himself in the step
+- Next real step: Mohammed Ibrahim Memon does the official step work himself in the step
   folder (own runs, own screenshots, own-voice defence); this draft is only
   preparation for that.

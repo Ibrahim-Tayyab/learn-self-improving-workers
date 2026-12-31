@@ -1,10 +1,10 @@
 # defence-placeholder/ — generic-TTS defence media (steps 4/7/11/16/20/25)
 
-> **PREP ONLY — NOT graded evidence, NOT Carlo's voice.** Every audio/video file is named
+> **PREP ONLY — NOT graded evidence, NOT Mohammed Ibrahim Memon's voice.** Every audio/video file is named
 > `step-NN-defence-PLACEHOLDER-NOT-CARLO-VOICE.mp3/.mp4` so it can never be mistaken for
-> Carlo's own-voice defence. Inside the audio/video there is no placeholder/swap mention:
+> Mohammed Ibrahim Memon's own-voice defence. Inside the audio/video there is no placeholder/swap mention:
 > each is a clean design explanation claiming no real run, trace, cost or score.
-> Carlo must record each real defence himself, in his own voice, from his real trace
+> Mohammed Ibrahim Memon must record each real defence himself, in his own voice, from his real trace
 > (<=5 min; step 25 <=10 min + demo), and link it in that step's NOTES.md.
 
 | Step | Audio | Video | Transcript |

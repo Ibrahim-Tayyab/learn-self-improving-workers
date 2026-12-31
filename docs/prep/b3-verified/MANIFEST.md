@@ -1,6 +1,6 @@
 # Manifest — B3 prep media/assets/prototype (Dec 30, 2026)
 
-Generic TTS voice, NOT Carlo's voice. No placeholder/swap mention inside audio/video.
+Generic TTS voice, NOT Mohammed Ibrahim Memon's voice. No placeholder/swap mention inside audio/video.
 
 | File | Bytes | Duration | SHA256 (first 16) |
 |---|---:|---|---|

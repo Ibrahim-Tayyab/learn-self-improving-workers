@@ -1,7 +1,7 @@
 # b3-verified — B3 Self-Improving Workers prep verification (30 Dec 2026)
 
 > **PREP ONLY — NOT GRADED EVIDENCE. Graded readiness: 0%.**
-> Every gap Muse could fix in `docs/prep/` was fixed; everything left is Carlo/admin-only.
+> Every gap Muse could fix in `docs/prep/` was fixed; everything left is Mohammed Ibrahim Memon/admin-only.
 > No fake evidence, runs, traces, scores, timestamps or voice claims. Official bootcamp
 > files and step folders are untouched — additions live only in `docs/prep/`.
 
@@ -15,5 +15,5 @@
 |---|---|
 | GAPS-FIXED.md | Gaps found and fixed in docs/prep only |
 | PROTOTYPE-VERIFICATION.md | Synthetic prototype test result (9 tests OK) |
-| CARLO-ACTIONS-EXACT.md | Exact remaining Carlo/admin actions, in order |
+| CARLO-ACTIONS-EXACT.md | Exact remaining Mohammed Ibrahim Memon/admin actions, in order |
 | MANIFEST.md | Media durations/sizes/hashes |

@@ -8,15 +8,29 @@
 
 ![Repository structure](assets/b3-structure.png)
 
-> **PREP ONLY — prepared by Muse 2026-12-30 for Carlo. NOT graded work, NOT evidence.
-> No run, trace, score, eval, screenshot, defence or interview is claimed. Synthetic / blank where stated.
-> Carlo must decide, build, run and write the real step work himself in the step folders, design call committed before code.
+> **DRAFT — prepared with Muse; prep only, not graded work or evidence (status in `docs/prep/README.md`).**
 
-This folder is the ONLY prep material pushed to Carlo's fork, clearly labelled.
+This folder is the ONLY prep material pushed to Mohammed Ibrahim Memon's fork, clearly labelled.
 It is not in any step folder, contains no NOTES.md/run.md/trace/eval-report, and must
-not be presented to a grader as step work. Before final submission, Carlo should
+not be presented to a grader as step work. Before final submission, Mohammed Ibrahim Memon should
 confirm with admin whether to delete docs/prep/ from the fork so nothing is mistaken
 for graded evidence (history would still show it; deleting is not hiding — it is labelled prep).
+
+## Status (updated 1 January 2027)
+
+- **Prep only; graded readiness 0%.** Nothing in this folder is a completed
+  step, run, trace, score, defence recording or interview, and nothing here
+  is evidence for grading.
+- Prepared with Muse's help in December 2026 as planning material.
+  DRAFT, PLACEHOLDER and CARLO-prompt labels are retained on purpose until
+  Mohammed Ibrahim Memon replaces them from his real work.
+- Still Mohammed Ibrahim Memon's alone: accounts and spend decisions,
+  design calls, real step builds and runs in the step folders, reflections
+  in his own words, and own-voice defence recordings.
+- 1 January 2027 cleanup: relative links checked (0 broken), repeated
+  banners shortened to one line, reflection drafts renamed to
+  `step-NN-reflection-draft.md`, defence-script drafts reworded per step.
+  No label was stripped and no result was added.
 
 ## Sanity check vs official upstream (read 2026-12-30)
 - Upstream: panaversity/learn-self-improving-workers, local b3-upstream main 30d3c76.
@@ -25,7 +39,7 @@ for graded evidence (history would still show it; deleting is not hiding — it 
 - SUBMITTING.md: work in own fork, submit fork once via form, NO pull requests to upstream.
   Do not edit bootcamp files (README/AGENTS/SUBMITTING/docs/step READMEs); own notes go in
   step-folder NOTES.md. Step 00 not graded. Code per step folder, each step from previous.
-- Accounts (Carlo's own): Anthropic Console bootcamp workspace + monthly spend limit + own key
+- Accounts (Mohammed Ibrahim Memon's own): Anthropic Console bootcamp workspace + monthly spend limit + own key
   (hosted agents from step 5 named by step); Cloudflare Workers lsiw-step-NN-<part>;
   Neon own project, branch per step from step 3; Stripe test mode only (step 23).
 - Tags: step-NN-done per finished+tested step (v2 suffix for fixes). This prep tag
@@ -45,21 +59,21 @@ for graded evidence (history would still show it; deleting is not hiding — it 
   (steps 4-5 on Claude advised if sitting CCDV-F). Client steps 1-20: Stockroom AP desk.
 
 ## Files here
-- ARCHITECTURE-DRAFT.md — draft boundary for Carlo to react to, not his step-03 ARCHITECTURE.md
-- DESIGN-CALL-QUESTIONS.md — upstream question per step, answers blank for Carlo
+- ARCHITECTURE-DRAFT.md — draft boundary for Mohammed Ibrahim Memon to react to, not his step-03 ARCHITECTURE.md
+- DESIGN-CALL-QUESTIONS.md — upstream question per step, answers blank for Mohammed Ibrahim Memon
 - STEP-CHECKLIST.md — per-step prep checklists mirrored from upstream, verify before use
 - GOLDEN-SET-DRAFT.md / INJECTION-TESTS-DRAFT.md / BUDGET-TEMPLATE.md — synthetic, NOT RUN
-- DEFENCE-OUTLINES.md — outline only, Carlo records own voice, no verbatim script
-- CARLO-INPUTS.md — Anthropic spend/accounts/choices only Carlo can give
+- DEFENCE-OUTLINES.md — outline only, Mohammed Ibrahim Memon records own voice, no verbatim script
+- CARLO-INPUTS.md — Anthropic spend/accounts/choices only Mohammed Ibrahim Memon can give
 - EXAM-26-28-PLAN.md — exam prep plan, no scores/mocks claimed
 
 - drafts-complete/ — design calls, reflections, defence scripts, exam drafts (approve/edit)
 - defence-placeholder/ — generic-TTS PLACEHOLDER-NOT-CARLO-VOICE audio/video/transcripts, steps 4/7/11/16/20/25
 - prototype/ — synthetic guardrail prototype + 9 unit tests (not evidence)
 - assets/ — README images above
-- b3-verified/ — Dec 30 gap-fix audit, prototype verification, manifest, Carlo actions
+- b3-verified/ — Dec 30 gap-fix audit, prototype verification, manifest, Mohammed Ibrahim Memon actions
 
 ## Status
 Prep: drafts complete + defence placeholder media + README images + synthetic prototype/tests
 (tag prep-b3-verified-dec30). Graded work: 0%. Real runs/evals/own-voice defences: 0 — none claimed.
-Next: Carlo inputs (CARLO-INPUTS.md), then step 00, then step 01 design call alone before code.
+Next: Mohammed Ibrahim Memon inputs (CARLO-INPUTS.md), then step 00, then step 01 design call alone before code.

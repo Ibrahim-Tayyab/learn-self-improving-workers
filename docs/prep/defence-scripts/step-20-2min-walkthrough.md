@@ -1,13 +1,13 @@
-> **DRAFT SCRIPT FOR CARLO TO RECORD** — Step 20, 2min-walkthrough, ~260-300 words. First-person speaking draft; fill every [CARLO: ...] from your real work, edit into your own words, then record in your own voice. No score, interview, or result is claimed here.
+> **DRAFT SCRIPT (Muse-assisted)** — Step 20, 2min-walkthrough, ~210-265 words; fill every [CARLO: ...] from real work and record in your own voice. No score, interview or result is claimed.
 
 # Step 20 — the always-on worker and its job definition (2min-walkthrough)
 
-[0:00] Assalamualaikum, I am Mohammed Ibrahim Memon. This is my Step 20 defence for B3 Self-Improving Workers, and my topic is the always-on worker and its job definition. [CARLO: name the exact deliverable files you are showing on screen.]
+[0:00] I am Mohammed Ibrahim Memon, and Step 20 turns the worker into something that is simply there: an always-on service with a written job definition. [CARLO: name the exact deliverable files you are showing on screen.]
 
-[0:20] First, the job itself. I am working on a governed worker with approval gates, isolation, and a done-check the model cannot fake. I wrote the brief first, so the outcome, inputs, and limits were my decision, not improvised by the model. [CARLO: state your real brief in one sentence.] The worker drafts; a person approves before anything leaves the system.
+[0:20] That definition came first in my brief, because an always-on worker without one is just a process that can go wrong at 3 a.m. [CARLO: state your real brief in one sentence.] It names the triggers, the envelope, the budget, and the point where a person takes over.
 
-[0:50] Now I will show you the work. Here is the deliverable, and here is the source it came from, side by side. [CARLO: walk the main screen or file slowly.] Every number traces back to a source, a rule, or a test. I rechecked the totals myself, because confident is not the same as correct. [CARLO: show your real check and its real result.]
+[0:50] Walk with me from an event arriving to work being done. [CARLO: walk the main screen or file slowly.] The inbox holds the event, one writer claims the case, and that ownership is what serialises everything after it. A second event for the same case queues behind the first instead of competing with it. [CARLO: show your real check and its real result.] The cost of learning is also on the record, so improvement is not free or invisible. Learning is also accounted for, not free. When the worker proposes a lesson, the cost of testing and promoting it sits on the record beside the benefit it claims. And when the inbox holds more work than the envelope allows, the queue is visible and ordered, because silent backlog is just a failure that has not introduced itself yet.
 
-[1:20] One thing that went wrong, or could easily have gone wrong, was this. [CARLO: give your real example.] I caught it against the source and my written rule, fixed the instruction, not just the answer, and reran the check. [CARLO: show the rerun evidence.]
+[1:20] Here is the double-action risk I went looking for. [CARLO: give your real example.] I fixed it at the ownership claim, the earliest point where the mistake could be prevented rather than cleaned up, and replayed the same sequence. [CARLO: show the rerun evidence.]
 
-[1:45] My decision: keep the worker in a clear envelope with approval gates, measured on checked results, not fluency. If the data changed tomorrow, I would recheck the sources, the totals, and the exceptions before trusting a single line. [CARLO: state what you would change next.] That is the standard I will keep for every step that follows from here. Thank you.
+[1:45] Next I would tighten the job definition further as real cases teach me where it is vague. [CARLO: state what you would change next.] Always-on only earns trust when its limits are written down. Thank you.

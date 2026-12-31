@@ -1,11 +1,8 @@
 # Step checklist 00-28 — PREP mirror, verify against upstream before use
 
-> **PREP ONLY — prepared by Muse 2026-12-30 for Carlo. NOT graded work, NOT evidence.
-> No run, trace, score, eval, screenshot, defence or interview is claimed. Synthetic / blank where stated.
-> Carlo must decide, build, run and write the real step work himself in the step folders, design call committed before code.
+> **DRAFT (Muse-assisted) — not evidence; Mohammed Ibrahim Memon must approve or edit from real work before any use.**
 
 Gates every graded step: (1) design call committed before code; (2) tests pass + from step 8 eval-report meets target; (3) safety: budget every run, from step 6 cross-tenant suite passes, governed actions via action layer. Evidence: run.md + trace.png (portal.png from 6, eval-report.md from 8), NOTES.md own words + practice score/misses + 3 reflection lines, tag step-NN-done. Defences own voice steps 4/7/11/16/20/25. Exam 26-28 complete/incomplete, no run/eval/defence, never copy mock/sample questions.
-
 
 ---
 
@@ -26,7 +23,6 @@ Prep-only extra:
 - [ ] Design call decided alone first, committed in fork before code
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-00-done pushed (fork only, never prep repo)
-
 
 ---
 
@@ -52,7 +48,6 @@ Prep-only extra:
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-01-done pushed (fork only, never prep repo)
 
-
 ---
 
 # Step 02 checklist — PREP (mirror of upstream submission checklist, verify against upstream before use)
@@ -75,7 +70,6 @@ Prep-only extra:
 - [ ] Design call decided alone first, committed in fork before code
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-02-done pushed (fork only, never prep repo)
-
 
 ---
 
@@ -103,7 +97,6 @@ Prep-only extra:
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-03-done pushed (fork only, never prep repo)
 
-
 ---
 
 # Step 04 checklist — PREP (mirror of upstream submission checklist, verify against upstream before use)
@@ -129,7 +122,6 @@ Prep-only extra:
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-04-done pushed (fork only, never prep repo)
 
-
 ---
 
 # Step 05 checklist — PREP (mirror of upstream submission checklist, verify against upstream before use)
@@ -153,7 +145,6 @@ Prep-only extra:
 - [ ] Design call decided alone first, committed in fork before code
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-05-done pushed (fork only, never prep repo)
-
 
 ---
 
@@ -179,7 +170,6 @@ Prep-only extra:
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-06-done pushed (fork only, never prep repo)
 
-
 ---
 
 # Step 07 checklist — PREP (mirror of upstream submission checklist, verify against upstream before use)
@@ -204,7 +194,6 @@ Prep-only extra:
 - [ ] Design call decided alone first, committed in fork before code
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-07-done pushed (fork only, never prep repo)
-
 
 ---
 
@@ -233,7 +222,6 @@ Prep-only extra:
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-08-done pushed (fork only, never prep repo)
 
-
 ---
 
 # Step 09 checklist — PREP (mirror of upstream submission checklist, verify against upstream before use)
@@ -259,7 +247,6 @@ Prep-only extra:
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-09-done pushed (fork only, never prep repo)
 
-
 ---
 
 # Step 10 checklist — PREP (mirror of upstream submission checklist, verify against upstream before use)
@@ -283,7 +270,6 @@ Prep-only extra:
 - [ ] Design call decided alone first, committed in fork before code
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-10-done pushed (fork only, never prep repo)
-
 
 ---
 
@@ -310,7 +296,6 @@ Prep-only extra:
 - [ ] Design call decided alone first, committed in fork before code
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-11-done pushed (fork only, never prep repo)
-
 
 ---
 
@@ -339,7 +324,6 @@ Prep-only extra:
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-12-done pushed (fork only, never prep repo)
 
-
 ---
 
 # Step 13 checklist — PREP (mirror of upstream submission checklist, verify against upstream before use)
@@ -365,7 +349,6 @@ Prep-only extra:
 - [ ] Design call decided alone first, committed in fork before code
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-13-done pushed (fork only, never prep repo)
-
 
 ---
 
@@ -393,7 +376,6 @@ Prep-only extra:
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-14-done pushed (fork only, never prep repo)
 
-
 ---
 
 # Step 15 checklist — PREP (mirror of upstream submission checklist, verify against upstream before use)
@@ -418,7 +400,6 @@ Prep-only extra:
 - [ ] Design call decided alone first, committed in fork before code
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-15-done pushed (fork only, never prep repo)
-
 
 ---
 
@@ -446,7 +427,6 @@ Prep-only extra:
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-16-done pushed (fork only, never prep repo)
 
-
 ---
 
 # Step 17 checklist — PREP (mirror of upstream submission checklist, verify against upstream before use)
@@ -471,7 +451,6 @@ Prep-only extra:
 - [ ] Design call decided alone first, committed in fork before code
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-17-done pushed (fork only, never prep repo)
-
 
 ---
 
@@ -499,7 +478,6 @@ Prep-only extra:
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-18-done pushed (fork only, never prep repo)
 
-
 ---
 
 # Step 19 checklist — PREP (mirror of upstream submission checklist, verify against upstream before use)
@@ -526,7 +504,6 @@ Prep-only extra:
 - [ ] Design call decided alone first, committed in fork before code
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-19-done pushed (fork only, never prep repo)
-
 
 ---
 
@@ -556,7 +533,6 @@ Prep-only extra:
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-20-done pushed (fork only, never prep repo)
 
-
 ---
 
 # Step 21 checklist — PREP (mirror of upstream submission checklist, verify against upstream before use)
@@ -582,7 +558,6 @@ Prep-only extra:
 - [ ] Design call decided alone first, committed in fork before code
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-21-done pushed (fork only, never prep repo)
-
 
 ---
 
@@ -610,7 +585,6 @@ Prep-only extra:
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-22-done pushed (fork only, never prep repo)
 
-
 ---
 
 # Step 23 checklist — PREP (mirror of upstream submission checklist, verify against upstream before use)
@@ -637,7 +611,6 @@ Prep-only extra:
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-23-done pushed (fork only, never prep repo)
 
-
 ---
 
 # Step 24 checklist — PREP (mirror of upstream submission checklist, verify against upstream before use)
@@ -662,7 +635,6 @@ Prep-only extra:
 - [ ] Design call decided alone first, committed in fork before code
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-24-done pushed (fork only, never prep repo)
-
 
 ---
 
@@ -692,7 +664,6 @@ Prep-only extra:
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-25-done pushed (fork only, never prep repo)
 
-
 ---
 
 # Step 26 checklist — PREP (mirror of upstream submission checklist, verify against upstream before use)
@@ -717,7 +688,6 @@ Prep-only extra:
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-26-done pushed (fork only, never prep repo)
 
-
 ---
 
 # Step 27 checklist — PREP (mirror of upstream submission checklist, verify against upstream before use)
@@ -741,7 +711,6 @@ Prep-only extra:
 - [ ] Design call decided alone first, committed in fork before code
 - [ ] No secrets / real-person data in run.md, trace.png, portal.png (read every line)
 - [ ] Fork synced, tag step-27-done pushed (fork only, never prep repo)
-
 
 ---
 

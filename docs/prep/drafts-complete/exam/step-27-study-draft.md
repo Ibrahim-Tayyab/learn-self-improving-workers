@@ -1,12 +1,11 @@
 # Exam study draft — Step 27: Revise weak domains
 
-> **DRAFT FOR CARLO APPROVE/EDIT — Muse 2026-12-30. NOT evidence. NO SCORES claimed.**
-> Exam steps 26-28 are complete/incomplete upstream; practice scores are Carlo's real sittings only.
+> **DRAFT (Muse-assisted) — not evidence; Mohammed Ibrahim Memon must approve or edit from real work before any use.**
 
 ## Study draft
-Revision plan in objective order, time per objective (Carlo sets). Drill on cheapest Claude tier with hard call cap Carlo sets; re-read book sections behind misses. Space sittings; log misses by domain only. No drill score is claimed in this draft — Carlo records real drill outcomes himself.
+Revision plan in objective order, time per objective (Mohammed Ibrahim Memon sets). Drill on cheapest Claude tier with hard call cap Mohammed Ibrahim Memon sets; re-read book sections behind misses. Space sittings; log misses by domain only. No drill score is claimed in this draft — Mohammed Ibrahim Memon records real drill outcomes himself.
 
-## Carlo inputs
+## Mohammed Ibrahim Memon inputs
 - [ ] Exam date window / fee approval: ____
 - [ ] Relation to Jan 3, 2027 PCAO-F confirmed: ____
 - [ ] Weak domains from real practice: ____

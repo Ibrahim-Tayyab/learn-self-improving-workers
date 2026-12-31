@@ -1,13 +1,9 @@
 # Step 12 reflection draft — Action layer
 
-> **DRAFT FOR CARLO APPROVE/EDIT — prepared by Muse 2026-12-30. NOT graded work, NOT evidence.**
-> No run, trace, score, eval, screenshot, defence recording, account, or spend is claimed.
-> Carlo: approve, edit in your own words, or reject each choice BEFORE building that step.
-> Commit the approved design call in the fork step NOTES.md before the code that builds it.
-> Reflection drafts must be rewritten after the real build/run — do not submit them as-is.
+> **DRAFT — prepared with Muse; prep only, not graded work or evidence (status in `docs/prep/README.md`).**
 
-> This is a pre-build reflection scaffold. It does NOT claim Carlo built, ran, or learned
-> anything yet. After the real step, Carlo rewrites every line from his real trace/eval.
+> This is a pre-build reflection scaffold. It does NOT claim Mohammed Ibrahim Memon built, ran, or learned
+> anything yet. After the real step, Mohammed Ibrahim Memon rewrites every line from his real trace/eval.
 
 ## Draft prompts with starter sentences (edit/delete freely)
 - **What I built (after real build):** "In step 12 I built ____. It runs by ____. The design call I chose was: B — because ____."
@@ -15,8 +11,8 @@
 - **What was hard:** "The hardest part was ____. I got past it by ____. Evidence: run.md / trace / eval-report link ____."
 - **A mistake / change:** "Claude proposed ____. I changed/refused/fixed it because ____." (Required honesty line — fill from real work; if none, say so.)
 - **Safety check:** "Company/person came from ____ (never the model). Budget/stop reason: ____. Cross-tenant/approval test: ____."
-- **Practice (AI-closed):** Score/answers: ____ (Carlo fills from a real sitting — no score is claimed in this draft.)
+- **Practice (AI-closed):** Score/answers: ____ (Mohammed Ibrahim Memon fills from a real sitting — no score is claimed in this draft.)
 - **What I will learn next on my own:** "Next I want to understand ____, because step 13 needs it / because my practice miss was in ____."
 
-## Carlo approval
+## Mohammed Ibrahim Memon approval
 - [ ] Rewritten in my own words after real build  - [ ] Links added  - [ ] No claim I cannot prove

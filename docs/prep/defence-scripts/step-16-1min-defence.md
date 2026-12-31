@@ -1,11 +1,11 @@
-> **DRAFT SCRIPT FOR CARLO TO RECORD** — Step 16, 1min-defence, ~130-150 words. First-person speaking draft; fill every [CARLO: ...] from your real work, edit into your own words, then record in your own voice. No score, interview, or result is claimed here.
+> **DRAFT SCRIPT (Muse-assisted)** — Step 16, 1min-defence, ~115-165 words; fill every [CARLO: ...] from real work and record in your own voice. No score, interview or result is claimed.
 
 # Step 16 — resilience and production fault behaviour (1min-defence)
 
-[0:00] Assalamualaikum, I am Mohammed Ibrahim Memon. This is my Step 16 defence for B3 Self-Improving Workers: resilience and production fault behaviour. I am working on a governed worker with approval gates, isolation, and a done-check the model cannot fake. [CARLO: name the deliverable on screen.]
+[0:00] Mohammed Ibrahim Memon, Step 16. Anyone can demo the happy path. This step is what my worker does on a bad day, when a dependency fails in the middle of real work. [CARLO: name the deliverable on screen.]
 
-[0:20] Here is how I did it. I wrote the brief and the limits first, then I let the worker draft inside that envelope. I checked every number and claim against its source, because fluent is not the same as correct. [CARLO: show your check and result.]
+[0:20] I injected faults on purpose: timeouts, refusals, half-finished actions. The worker has to stop safely, record where it stopped, and never quietly retry something consequential into a duplicate. The runbook says what a person does next. [CARLO: show your check and result.] A canary release is part of the same story: new behaviour meets a small slice of work first, so a bad version is caught by evidence, not by a customer's complaint.
 
-[0:40] One failure I caught was this. [CARLO: your real example and fix.] I fixed the instruction and reran the check, so the fix is proven. The worker never approves its own work; a person signs.
+[0:40] One drill exposed behaviour I did not want in production. [CARLO: your real example and fix.] The fix went into the failure handling, and the same fault was injected again to prove the new behaviour.
 
-[0:55] If the data changed tomorrow, I would recheck sources, totals, and exceptions before trusting anything. Thank you.
+[0:55] Fail loudly, stop safely, recover by the book. That is the claim. Thank you.
